@@ -5,64 +5,64 @@
 <meta name="viewport" content="width=device-width">
 <meta name="theme-color" content="#222"><meta name="generator" content="Hexo 7.3.0">
 
-  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
-  <link rel="mask-icon" href="/images/safari-pinned-tab.svg" color="#222">
+  <link rel="apple-touch-icon" sizes="180x180" href="/blog/images/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/blog/images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/blog/images/favicon-16x16.png">
+  <link rel="mask-icon" href="/blog/images/safari-pinned-tab.svg" color="#222">
 
-<link rel="stylesheet" href="/css/main.css">
+<link rel="stylesheet" href="/blog/css/main.css">
 
 
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha256-XOqroi11tY4EFQMR9ZYwZWKj5ZXiftSx36RRuC3anlA=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"lydiazly.github.io","root":"/","images":"/images","scheme":"Gemini","darkmode":false,"version":"8.20.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12,"width":250},"copycode":{"enable":true,"style":"mac"},"fold":{"enable":false,"height":500},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":true,"lazyload":true,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"transition":{"menu_item":"fadeInDown","post_block":"none","post_header":"none","post_body":"none","coll_header":"fadeInLeft","sidebar":"none"}},"prism":false,"i18n":{"placeholder":"Searching...","empty":"We didn't find any results for the search: ${query}","hits_time":"${hits} results found in ${time} ms","hits":"${hits} results found"},"path":"/search.xml","localsearch":{"enable":true,"trigger":"auto","top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js"></script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"lydiazly.github.io","root":"/blog/","images":"/blog/images","scheme":"Gemini","darkmode":false,"version":"8.20.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12,"width":250},"copycode":{"enable":true,"style":"mac"},"fold":{"enable":false,"height":500},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":true,"lazyload":true,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"transition":{"menu_item":"fadeInDown","post_block":"none","post_header":"none","post_body":"none","coll_header":"fadeInLeft","sidebar":"none"}},"prism":false,"i18n":{"placeholder":"Searching...","empty":"We didn't find any results for the search: ${query}","hits_time":"${hits} results found in ${time} ms","hits":"${hits} results found"},"path":"/blog/search.xml","localsearch":{"enable":true,"trigger":"auto","top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/blog/js/config.js"></script>
 
     <meta name="description" content="Jupyter Notebook  FITS Data  简介 优势: 开源, 用户广, 用途广, 社区完善, 新手友好 https:&#x2F;&#x2F;www.jetbrains.com&#x2F;research&#x2F;python-developers-survey-2017&#x2F; 2017年的 python 使用调查报告 https:&#x2F;&#x2F;www.jetbrains.com&#x2F;research&#x2F;python-developer">
 <meta property="og:type" content="blog">
 <meta property="og:title" content="Python 简易教程 (lecture for Solar Group)">
-<meta property="og:url" content="https://lydiazly.github.io/main">
+<meta property="og:url" content="https://lydiazly.github.io/blog/main">
 <meta property="og:site_name" content="Lydia&#39;s notes">
 <meta property="og:description" content="Jupyter Notebook  FITS Data  简介 优势: 开源, 用户广, 用途广, 社区完善, 新手友好 https:&#x2F;&#x2F;www.jetbrains.com&#x2F;research&#x2F;python-developers-survey-2017&#x2F; 2017年的 python 使用调查报告 https:&#x2F;&#x2F;www.jetbrains.com&#x2F;research&#x2F;python-developer">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://lydiazly.github.io/main/Python%20Developers%20Survey%202017%20-%20Results-018.png">
-<meta property="og:image" content="https://lydiazly.github.io/main/Python%20Developers%20Survey%202017%20-%20Results-019.png">
-<meta property="og:image" content="https://lydiazly.github.io/main/Python%20Developers%20Survey%202017%20-%20Results-020.png">
-<meta property="og:image" content="https://lydiazly.github.io/main/logo-large.72ad8bf1.svg">
-<meta property="og:image" content="https://lydiazly.github.io/main/DataScienceLibraries-01.png">
-<meta property="og:image" content="https://lydiazly.github.io/main/Conda-DistributionDiagram-01.png">
-<meta property="og:image" content="https://lydiazly.github.io/main/Conda%20%E2%80%94%20Conda%20documentation.png">
-<meta property="og:image" content="https://lydiazly.github.io/main/IPython.png">
-<meta property="og:image" content="https://lydiazly.github.io/main/jupyterlogo.png">
-<meta property="og:image" content="https://lydiazly.github.io/main/nbviewer.png">
-<meta property="og:image" content="https://lydiazly.github.io/main/SciPy.png">
-<meta property="og:image" content="https://lydiazly.github.io/main/scikitlogo.png">
-<meta property="og:image" content="https://lydiazly.github.io/main/skimage01.png">
-<meta property="og:image" content="https://lydiazly.github.io/main/Matplotlib.png">
-<meta property="og:image" content="https://lydiazly.github.io/main/annotation_demo2_00.png">
-<meta property="og:image" content="https://lydiazly.github.io/main/contour_demo_05.png">
-<meta property="og:image" content="https://lydiazly.github.io/main/named_colors.png">
-<meta property="og:image" content="https://lydiazly.github.io/main/astropy_banner.svg">
-<meta property="og:image" content="https://lydiazly.github.io/main/Screenshot_20180625-005924.png">
-<meta property="og:image" content="https://lydiazly.github.io/main/sphx_glr_lat_lon_lines_001.png">
-<meta property="og:image" content="https://lydiazly.github.io/main/sphx_glr_submaps_and_cropping_001.png">
-<meta property="og:image" content="https://lydiazly.github.io/main/main_126_1.png">
-<meta property="og:image" content="https://lydiazly.github.io/main/pycharm.jpg">
-<meta property="og:image" content="https://lydiazly.github.io/main/jupyterlab.png">
+<meta property="og:image" content="https://lydiazly.github.io/blog/main/Python%20Developers%20Survey%202017%20-%20Results-018.png">
+<meta property="og:image" content="https://lydiazly.github.io/blog/main/Python%20Developers%20Survey%202017%20-%20Results-019.png">
+<meta property="og:image" content="https://lydiazly.github.io/blog/main/Python%20Developers%20Survey%202017%20-%20Results-020.png">
+<meta property="og:image" content="https://lydiazly.github.io/blog/main/logo-large.72ad8bf1.svg">
+<meta property="og:image" content="https://lydiazly.github.io/blog/main/DataScienceLibraries-01.png">
+<meta property="og:image" content="https://lydiazly.github.io/blog/main/Conda-DistributionDiagram-01.png">
+<meta property="og:image" content="https://lydiazly.github.io/blog/main/Conda%20%E2%80%94%20Conda%20documentation.png">
+<meta property="og:image" content="https://lydiazly.github.io/blog/main/IPython.png">
+<meta property="og:image" content="https://lydiazly.github.io/blog/main/jupyterlogo.png">
+<meta property="og:image" content="https://lydiazly.github.io/blog/main/nbviewer.png">
+<meta property="og:image" content="https://lydiazly.github.io/blog/main/SciPy.png">
+<meta property="og:image" content="https://lydiazly.github.io/blog/main/scikitlogo.png">
+<meta property="og:image" content="https://lydiazly.github.io/blog/main/skimage01.png">
+<meta property="og:image" content="https://lydiazly.github.io/blog/main/Matplotlib.png">
+<meta property="og:image" content="https://lydiazly.github.io/blog/main/annotation_demo2_00.png">
+<meta property="og:image" content="https://lydiazly.github.io/blog/main/contour_demo_05.png">
+<meta property="og:image" content="https://lydiazly.github.io/blog/main/named_colors.png">
+<meta property="og:image" content="https://lydiazly.github.io/blog/main/astropy_banner.svg">
+<meta property="og:image" content="https://lydiazly.github.io/blog/main/Screenshot_20180625-005924.png">
+<meta property="og:image" content="https://lydiazly.github.io/blog/main/sphx_glr_lat_lon_lines_001.png">
+<meta property="og:image" content="https://lydiazly.github.io/blog/main/sphx_glr_submaps_and_cropping_001.png">
+<meta property="og:image" content="https://lydiazly.github.io/blog/main/main_126_1.png">
+<meta property="og:image" content="https://lydiazly.github.io/blog/main/pycharm.jpg">
+<meta property="og:image" content="https://lydiazly.github.io/blog/main/jupyterlab.png">
 <meta property="article:published_time" content="2018-07-03T03:56:13.000Z">
 <meta property="article:modified_time" content="2018-07-03T03:56:13.000Z">
 <meta property="article:author" content="Lydia Zhang">
 <meta property="article:tag" content="python">
 <meta property="article:tag" content="jupyter">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://lydiazly.github.io/main/Python%20Developers%20Survey%202017%20-%20Results-018.png">
+<meta name="twitter:image" content="https://lydiazly.github.io/blog/main/Python%20Developers%20Survey%202017%20-%20Results-018.png">
 
 
-<link rel="canonical" href="https://lydiazly.github.io/main.html">
+<link rel="canonical" href="https://lydiazly.github.io/blog/main.html">
 
 
 
-<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"en","comments":true,"permalink":"https://lydiazly.github.io/main","path":"/main.html","title":"Python 简易教程 (lecture for Solar Group)"}</script>
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"en","comments":true,"permalink":"https://lydiazly.github.io/blog/main","path":"/main.html","title":"Python 简易教程 (lecture for Solar Group)"}</script>
 
 <script class="next-config" data-name="calendar" type="application/json">""</script>
 <title>Python 简易教程 (lecture for Solar Group) | Lydia's notes</title>
@@ -76,9 +76,9 @@
 
 
   <noscript>
-    <link rel="stylesheet" href="/css/noscript.css">
+    <link rel="stylesheet" href="/blog/css/noscript.css">
   </noscript>
-<link rel="alternate" href="/atom.xml" title="Lydia's notes" type="application/atom+xml">
+<link rel="alternate" href="/blog/atom.xml" title="Lydia's notes" type="application/atom+xml">
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -97,13 +97,13 @@
 
   <div class="site-meta">
 
-    <a href="/" class="brand" rel="start">
+    <a href="/blog/" class="brand" rel="start">
       <i class="logo-line"></i>
       <p class="site-title">Lydia's notes</p>
       <i class="logo-line"></i>
     </a>
       <p class="site-subtitle" itemprop="description">Tips about Python and Linux.</p>
-      <img class="custom-logo-image" src="/images/logo2.png" alt="Lydia's notes">
+      <img class="custom-logo-image" src="/blog/images/logo2.png" alt="Lydia's notes">
   </div>
 
   <div class="site-nav-right">
@@ -116,7 +116,7 @@
 
 
 <nav class="site-nav">
-  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>Home</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>About</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>Tags<span class="badge">11</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>Categories<span class="badge">4</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>Archives<span class="badge">15</span></a></li><li class="menu-item menu-item-rss"><a href="/atom.xml" rel="section"><i class="fa fa-rss fa-fw"></i>RSS</a></li>
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/blog/" rel="section"><i class="fa fa-home fa-fw"></i>Home</a></li><li class="menu-item menu-item-about"><a href="/blog/about/" rel="section"><i class="fa fa-user fa-fw"></i>About</a></li><li class="menu-item menu-item-tags"><a href="/blog/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>Tags<span class="badge">11</span></a></li><li class="menu-item menu-item-categories"><a href="/blog/categories/" rel="section"><i class="fa fa-th fa-fw"></i>Categories<span class="badge">4</span></a></li><li class="menu-item menu-item-archives"><a href="/blog/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>Archives<span class="badge">15</span></a></li><li class="menu-item menu-item-rss"><a href="/blog/atom.xml" rel="section"><i class="fa fa-rss fa-fw"></i>RSS</a></li>
       <li class="menu-item menu-item-search">
         <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>Search
         </a>
@@ -179,18 +179,18 @@
 <div class="site-state-wrap animated">
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
-        <a href="/archives/">
+        <a href="/blog/archives/">
           <span class="site-state-item-count">15</span>
           <span class="site-state-item-name">posts</span>
         </a>
       </div>
       <div class="site-state-item site-state-categories">
-          <a href="/categories/">
+          <a href="/blog/categories/">
         <span class="site-state-item-count">4</span>
         <span class="site-state-item-name">categories</span></a>
       </div>
       <div class="site-state-item site-state-tags">
-          <a href="/tags/">
+          <a href="/blog/tags/">
         <span class="site-state-item-count">11</span>
         <span class="site-state-item-name">tags</span></a>
       </div>
@@ -238,10 +238,10 @@
   
 
   <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="en">
-    <link itemprop="mainEntityOfPage" href="https://lydiazly.github.io/main">
+    <link itemprop="mainEntityOfPage" href="https://lydiazly.github.io/blog/main">
 
     <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
+      <meta itemprop="image" content="/blog/images/avatar.gif">
       <meta itemprop="name" content="Lydia Zhang">
     </span>
 
@@ -275,7 +275,7 @@
       </span>
       <span class="post-meta-item-text">In</span>
         <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-          <a href="/categories/Lecture-Topics/" itemprop="url" rel="index"><span itemprop="name">Lecture Topics</span></a>
+          <a href="/blog/categories/Lecture-Topics/" itemprop="url" rel="index"><span itemprop="name">Lecture Topics</span></a>
         </span>
     </span>
 
@@ -307,9 +307,9 @@ class="uri">https://www.jetbrains.com/research/python-developers-survey-2017/</a
 <p>2017年的 python 使用调查报告 <a
 target="_blank" rel="noopener" href="https://www.jetbrains.com/research/python-developers-survey-2017/"
 class="uri">https://www.jetbrains.com/research/python-developers-survey-2017/</a>
-<img data-src='/main/Python Developers Survey 2017 - Results-018.png' >
-<img data-src='/main/Python Developers Survey 2017 - Results-019.png' >
-<img data-src='/main/Python Developers Survey 2017 - Results-020.png' ></p>
+<img data-src='/blog/main/Python Developers Survey 2017 - Results-018.png' >
+<img data-src='/blog/main/Python Developers Survey 2017 - Results-019.png' >
+<img data-src='/blog/main/Python Developers Survey 2017 - Results-020.png' ></p>
 <p>参考网站:</p>
 <ul>
 <li>官方网站: <a target="_blank" rel="noopener" href="https://www.python.org/"
@@ -345,7 +345,7 @@ class="headerlink"></a>语法特点</h3>
 <li>空格不敏感 <figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">a + b * c ** <span class="number">2</span> / d</span><br><span class="line">f (a, b)</span><br></pre></td></tr></table></figure> <br></li>
 <li>大小写敏感, 使用大小写组合的变量名风格
 (下划线仍是合法变量名字符,但有特殊含义, 见 <a
-href="/advance.html#脚本相关">Python 进阶#脚本相关</a>) <figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">from</span> scipy.interpolate <span class="keyword">import</span> BSpline</span><br></pre></td></tr></table></figure>
+href="/blog/advance.html#脚本相关">Python 进阶#脚本相关</a>) <figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">from</span> scipy.interpolate <span class="keyword">import</span> BSpline</span><br></pre></td></tr></table></figure>
 <figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">import</span> pandas <span class="keyword">as</span> pd</span><br><span class="line">dataFrame = pd.DataFrame(array)</span><br></pre></td></tr></table></figure> 见 <a href="#idl-sav-文件读取">IDL sav 文件读取</a>
 <br><br></li>
 <li>括号内换行不用换行符 <br><br></li>
@@ -440,7 +440,7 @@ class="headerlink"></a>list, tuple, dict, set</h3>
 <figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">s = &#123;<span class="number">3</span>, <span class="number">2</span>, <span class="number">1</span>, <span class="number">3</span>&#125;  <span class="comment"># set, 将自动排序并去除重复, 常用于 for 循环</span></span><br><span class="line">s  <span class="comment"># 不能用 s[i] 来索引</span></span><br></pre></td></tr></table></figure>
 <pre><code>&#123;1, 2, 3&#125;</code></pre>
 <p>set 不可索引, 但可用作 for 循环. 见 <a
-href="/advance.html#循环-迭代器-生成器">Python 进阶#迭代器</a></p>
+href="/blog/advance.html#循环-迭代器-生成器">Python 进阶#迭代器</a></p>
 <figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">for</span> i <span class="keyword">in</span> s:</span><br><span class="line">    <span class="built_in">print</span>(i)</span><br></pre></td></tr></table></figure>
 <pre><code>1
 2
@@ -453,7 +453,7 @@ href="/advance.html#循环-迭代器-生成器">Python 进阶#迭代器</a></p>
 <h3 id="相关工具"><a href="#相关工具"
 class="headerlink"></a>相关工具</h3>
 <h4 id="pip"><a href="#pip" class="headerlink"></a>pip</h4>
-<p><img data-src='/main/logo-large.72ad8bf1.svg' /></p>
+<p><img data-src='/blog/main/logo-large.72ad8bf1.svg' /></p>
 <blockquote>
 <p>The <strong>Python Package Index (PyPI)</strong> is a repository of
 software for the Python programming language.<br/> PyPI helps you find
@@ -462,34 +462,34 @@ and install software developed and shared by the Python community.<br/>
 </blockquote>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ pip install &lt;pkg_name&gt;</span><br></pre></td></tr></table></figure>
 <p>    (其他命令见 <a
-href="/installpy.html#用-pip-安装-python-包">Python 安装和配置#用 pip
+href="/blog/installpy.html#用-pip-安装-python-包">Python 安装和配置#用 pip
 安装 python 包</a>)</p>
 <h4 id="anaconda"><a href="#anaconda"
 class="headerlink"></a>Anaconda</h4>
-<p><img data-src='/main/DataScienceLibraries-01.png' />
-<img data-src='/main/Conda-DistributionDiagram-01.png' /></p>
-<p><img data-src='/main/Conda — Conda documentation.png' /></p>
+<p><img data-src='/blog/main/DataScienceLibraries-01.png' />
+<img data-src='/blog/main/Conda-DistributionDiagram-01.png' /></p>
+<p><img data-src='/blog/main/Conda — Conda documentation.png' /></p>
 <p><strong>Anaconda</strong> (https://www.anaconda.com/)<br> 安装好的
 conda 包含独立于系统的 python 版本, 一部分已编译好的包, pip 工具,
 以及不同环境的子目录.<br/> 可根据需要切换不同的 conda 环境以使用不同的
 python 版本或不同的包的组合.</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ conda install &lt;pkg_name&gt;</span><br></pre></td></tr></table></figure>
-<p>其他命令见 <a href="/installpy.html#使用-conda-命令">Python
+<p>其他命令见 <a href="/blog/installpy.html#使用-conda-命令">Python
 安装和配置#使用 conda 命令</a><br> 详细说明见 <a
-href="/advance.html#anaconda">Python 进阶#Anaconda</a></p>
+href="/blog/advance.html#anaconda">Python 进阶#Anaconda</a></p>
 <h4 id="ipython-jupyter"><a href="#ipython-jupyter"
 class="headerlink"></a>IPython &amp; Jupyter</h4>
-<p><img style='float: center;' data-src='/main/IPython.png' /></p>
+<p><img style='float: center;' data-src='/blog/main/IPython.png' /></p>
 <figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># Have a look (ipython)</span></span><br><span class="line">!cd &amp;&amp; gnome-terminal --window-<span class="keyword">with</span>-profile=<span class="string">&#x27;lydia_white&#x27;</span></span><br><span class="line">!sleep <span class="number">0.5</span> &amp;&amp; xdotool <span class="built_in">type</span> --delay <span class="number">200</span> <span class="string">&quot;ipython&quot;</span> &amp;&amp; xdotool key Return</span><br><span class="line">!sleep <span class="number">3</span> &amp;&amp; xdotool <span class="built_in">type</span> --delay <span class="number">200</span> <span class="string">&quot;!idl&quot;</span> &amp;&amp; xdotool key Return</span><br><span class="line">!sleep <span class="number">3</span> &amp;&amp; xdotool key Ctrl+d</span><br><span class="line">!sleep <span class="number">1</span> &amp;&amp; xdotool <span class="built_in">type</span> --delay <span class="number">200</span> <span class="string">&quot;!csh -c sswidl&quot;</span> &amp;&amp; xdotool key Return</span><br></pre></td></tr></table></figure>
 <center>
 <a target="_blank" rel="noopener" href="http://jupyter.org/" class="uri">http://jupyter.org/</a>
 </center>
-<p><img style='float: center;' data-src='/main/jupyterlogo.png' /></p>
+<p><img style='float: center;' data-src='/blog/main/jupyterlogo.png' /></p>
 <center>
 <a target="_blank" rel="noopener" href="https://nbviewer.jupyter.org/"
 class="uri">https://nbviewer.jupyter.org/</a>
 </center>
-<p><img style='float: center;' data-src='/main/nbviewer.png' /></p>
+<p><img style='float: center;' data-src='/blog/main/nbviewer.png' /></p>
 <p>参考文档 <a target="_blank" rel="noopener" href="http://jupyter-notebook.readthedocs.io/en/stable/"
 class="uri">http://jupyter-notebook.readthedocs.io/en/stable/</a></p>
 <ul>
@@ -507,13 +507,13 @@ class="headerlink"></a>NumPy, SciPy</h3>
 <center>
 <a target="_blank" rel="noopener" href="https://www.scipy.org" class="uri">https://www.scipy.org</a>
 </center>
-<p><img data-src='/main/SciPy.png' /></p>
+<p><img data-src='/blog/main/SciPy.png' /></p>
 <center>
 <a target="_blank" rel="noopener" href="http://scikit-image.org"
 class="uri">http://scikit-image.org</a>
 </center>
-<p><img data-src='/main/scikitlogo.png' />
-<img data-src='/main/skimage01.png' /></p>
+<p><img data-src='/blog/main/scikitlogo.png' />
+<img data-src='/blog/main/skimage01.png' /></p>
 <figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">import</span> numpy <span class="keyword">as</span> np</span><br></pre></td></tr></table></figure>
 <p>导入包的不同方式将在各例子中看到.</p>
 <p>参考:</p>
@@ -621,15 +621,15 @@ class="uri">https://docs.scipy.org/doc/numpy/user/basics.creation.html#arrays-cr
 <p>更多数组操作见 numpy 官网 <a
 target="_blank" rel="noopener" href="https://docs.scipy.org/doc/numpy/reference/routines.array-manipulation.html"
 class="uri">https://docs.scipy.org/doc/numpy/reference/routines.array-manipulation.html</a>
-矩阵操作见 <a href="/advance.html#矩阵">Python 进阶#矩阵</a></p>
+矩阵操作见 <a href="/blog/advance.html#矩阵">Python 进阶#矩阵</a></p>
 <h3 id="matplotlib"><a href="#matplotlib"
 class="headerlink"></a>Matplotlib</h3>
 <ul>
 <li><p>官方示例 <a target="_blank" rel="noopener" href="https://matplotlib.org/tutorials/index.html"
 class="uri">https://matplotlib.org/tutorials/index.html</a>
-<img data-src='/main/Matplotlib.png' />
-<img data-src='/main/annotation_demo2_00.png' />
-<img data-src='/main/contour_demo_05.png' /></p></li>
+<img data-src='/blog/main/Matplotlib.png' />
+<img data-src='/blog/main/annotation_demo2_00.png' />
+<img data-src='/blog/main/contour_demo_05.png' /></p></li>
 <li><p>官方教程 <a
 target="_blank" rel="noopener" href="https://matplotlib.org/tutorials/introductory/usage.html"
 class="uri">https://matplotlib.org/tutorials/introductory/usage.html</a></p></li>
@@ -652,12 +652,12 @@ target="_blank" rel="noopener" href="https://matplotlib.org/examples/color/color
 class="uri">https://matplotlib.org/examples/color/colormaps_reference.html</a></li>
 <li>legend <a target="_blank" rel="noopener" href="https://matplotlib.org/users/legend_guide.html"
 class="uri">https://matplotlib.org/users/legend_guide.html</a> <br>
-<img data-src='/main/named_colors.png' /></li>
+<img data-src='/blog/main/named_colors.png' /></li>
 </ul>
 <h3 id="天文相关包"><a href="#天文相关包"
 class="headerlink"></a>天文相关包</h3>
 <h4 id="astropy"><a href="#astropy" class="headerlink"></a>Astropy</h4>
-<p><img data-src='/main/astropy_banner.svg' /></p>
+<p><img data-src='/blog/main/astropy_banner.svg' /></p>
 <p>官方文档 <a target="_blank" rel="noopener" href="http://docs.astropy.org/en/stable/index.html"
 class="uri">http://docs.astropy.org/en/stable/index.html</a></p>
 <p>坐标系统 <a
@@ -668,10 +668,10 @@ class="uri">http://docs.astropy.org/en/stable/coordinates/index.html</a></p>
 target="_blank" rel="noopener" href="https://python4astronomers.github.io/astropy/astropy.html"
 class="uri">https://python4astronomers.github.io/astropy/astropy.html</a></p>
 <h4 id="sunpy"><a href="#sunpy" class="headerlink"></a>SunPy</h4>
-<p><img data-src='/main/Screenshot_20180625-005924.png' />
-<img data-src='/main/sphx_glr_lat_lon_lines_001.png' />
-<img data-src='/main/sphx_glr_submaps_and_cropping_001.png' /></p>
-<p><br> HMI 示例见 <a href="/advance.html#sunpy-示例">Python 进阶#SunPy
+<p><img data-src='/blog/main/Screenshot_20180625-005924.png' />
+<img data-src='/blog/main/sphx_glr_lat_lon_lines_001.png' />
+<img data-src='/blog/main/sphx_glr_submaps_and_cropping_001.png' /></p>
+<p><br> HMI 示例见 <a href="/blog/advance.html#sunpy-示例">Python 进阶#SunPy
 示例</a><br> <a target="_blank" rel="noopener" href="https://github.com/lydiazly/scripts-sunpy"
 class="uri">https://github.com/lydiazly/scripts-sunpy</a></p>
 <p><br><br> 参考:</p>
@@ -700,7 +700,7 @@ class="uri">http://docs.sunpy.org/en/stable/guide/acquiring_data/fido.html</a></
 <pre><code>/home/lydia/miniconda3/lib/python3.6/site-packages/sunpy/map/sources/sdo.py:48: SunpyDeprecationWarning: Use Matplotlib to load the colormaps
   self.plot_settings[&#39;cmap&#39;] = cm.get_cmap(self._get_cmap_name())</code></pre>
 <figure>
-<img data-src="/main/main_126_1.png" alt="png" />
+<img data-src="/blog/main/main_126_1.png" alt="png" />
 <figcaption aria-hidden="true">png</figcaption>
 </figure>
 <p>获取一些常数:</p>
@@ -821,10 +821,10 @@ Space Telescope (HST), James Webb Space Telescope (JWST), and others.
 <br><br></li>
 <li>PyCharm <a target="_blank" rel="noopener" href="https://www.jetbrains.com/pycharm/"
 class="uri">https://www.jetbrains.com/pycharm/</a>
-<img data-src='/main/pycharm.jpg' > <br><br></li>
+<img data-src='/blog/main/pycharm.jpg' > <br><br></li>
 <li>Jupyterlab <a target="_blank" rel="noopener" href="http://jupyterlab.readthedocs.io/en/stable/"
 class="uri">http://jupyterlab.readthedocs.io/en/stable/</a>
-<img data-src='/main/jupyterlab.png' ></li>
+<img data-src='/blog/main/jupyterlab.png' ></li>
 </ul>
 
     </div>
@@ -835,20 +835,20 @@ class="uri">http://jupyterlab.readthedocs.io/en/stable/</a>
 
     <footer class="post-footer">
           <div class="post-tags">
-              <a href="/tags/python/" rel="tag"><i class="fa fa-tag"></i> python</a>
-              <a href="/tags/jupyter/" rel="tag"><i class="fa fa-tag"></i> jupyter</a>
+              <a href="/blog/tags/python/" rel="tag"><i class="fa fa-tag"></i> python</a>
+              <a href="/blog/tags/jupyter/" rel="tag"><i class="fa fa-tag"></i> jupyter</a>
           </div>
 
         
 
           <div class="post-nav">
             <div class="post-nav-item">
-                <a href="/installpy" rel="prev" title="Python 安装和配置">
+                <a href="/blog/installpy" rel="prev" title="Python 安装和配置">
                   <i class="fa fa-angle-left"></i> Python 安装和配置
                 </a>
             </div>
             <div class="post-nav-item">
-                <a href="/advance" rel="next" title="Python 进阶 (lecture for Solar Group)">
+                <a href="/blog/advance" rel="next" title="Python 进阶 (lecture for Solar Group)">
                   Python 进阶 (lecture for Solar Group) <i class="fa fa-angle-right"></i>
                 </a>
             </div>
@@ -923,10 +923,10 @@ class="uri">http://jupyterlab.readthedocs.io/en/stable/</a>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/next-theme-pjax/0.6.0/pjax.min.js" integrity="sha256-vxLn1tSKWD4dqbMRyv940UYw4sXgMtYcK6reefzZrao=" crossorigin="anonymous"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/medium-zoom/1.1.0/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/lozad.js/1.16.0/lozad.min.js" integrity="sha256-mOFREFhqmHeQbXpK2lp4nA3qooVgACfh88fpJftLBbc=" crossorigin="anonymous"></script>
-<script src="/js/comments.js"></script><script src="/js/utils.js"></script><script src="/js/sidebar.js"></script><script src="/js/next-boot.js"></script><script src="/js/pjax.js"></script>
+<script src="/blog/js/comments.js"></script><script src="/blog/js/utils.js"></script><script src="/blog/js/sidebar.js"></script><script src="/blog/js/next-boot.js"></script><script src="/blog/js/pjax.js"></script>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.4.1/search.js" integrity="sha256-1kfA5uHPf65M5cphT2dvymhkuyHPQp5A53EGZOnOLmc=" crossorigin="anonymous"></script>
-<script src="/js/third-party/search/local-search.js"></script>
+<script src="/blog/js/third-party/search/local-search.js"></script>
 
 
 
@@ -943,7 +943,7 @@ class="uri">http://jupyterlab.readthedocs.io/en/stable/</a>
   
 
   <script class="next-config" data-name="enableMath" type="application/json">false</script><script class="next-config" data-name="mathjax" type="application/json">{"enable":true,"tags":"all","js":{"url":"https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.js","integrity":"sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI="}}</script>
-<script src="/js/third-party/math/mathjax.js"></script>
+<script src="/blog/js/third-party/math/mathjax.js"></script>
 
 
 

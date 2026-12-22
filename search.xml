@@ -2,7 +2,7 @@
 <search>
   <entry>
     <title>Python 安装和配置</title>
-    <url>//installpy.html</url>
+    <url>/blog/installpy.html</url>
     <content><![CDATA[<p>
 <a class="btn" href="https://github.com/lydiazly/python-intro/raw/master/notebooks/installpy.zip"><i class="fa fa-download fa-fw"></i>Jupyter Notebook</a>
 </p>
@@ -474,7 +474,7 @@ Cell 内导入) <figure class="highlight python"><table><tr><td class="code"><pr
   </entry>
   <entry>
     <title>Python 简易教程 (lecture for Solar Group)</title>
-    <url>//main.html</url>
+    <url>/blog/main.html</url>
     <content><![CDATA[<p>
 <a class="btn" href="https://github.com/lydiazly/python-intro/raw/master/notebooks/python-intro.zip"><i class="fa fa-download fa-fw"></i>Jupyter Notebook</a>
 <wbr> <a class="btn" href="https://pan.baidu.com/s/1nwsIcDr?pwd=s5re"><i class="fa fa-download fa-fw"></i>FITS Data</a>
@@ -487,9 +487,9 @@ class="uri">https://www.jetbrains.com/research/python-developers-survey-2017/</a
 <p>2017年的 python 使用调查报告 <a
 href="https://www.jetbrains.com/research/python-developers-survey-2017/"
 class="uri">https://www.jetbrains.com/research/python-developers-survey-2017/</a>
-<img data-src='/main/Python Developers Survey 2017 - Results-018.png' >
-<img data-src='/main/Python Developers Survey 2017 - Results-019.png' >
-<img data-src='/main/Python Developers Survey 2017 - Results-020.png' ></p>
+<img data-src='/blog/main/Python Developers Survey 2017 - Results-018.png' >
+<img data-src='/blog/main/Python Developers Survey 2017 - Results-019.png' >
+<img data-src='/blog/main/Python Developers Survey 2017 - Results-020.png' ></p>
 <p>参考网站:</p>
 <ul>
 <li>官方网站: <a href="https://www.python.org/"
@@ -525,7 +525,7 @@ class="headerlink"></a>语法特点</h3>
 <li>空格不敏感 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line">a + b * c ** <span class="number">2</span> / d</span><br><span class="line">f (a, b)</span><br></pre></td></tr></table></figure> <br></li>
 <li>大小写敏感, 使用大小写组合的变量名风格
 (下划线仍是合法变量名字符,但有特殊含义, 见 <a
-href="/advance.html#脚本相关">Python 进阶#脚本相关</a>) <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">from</span> scipy.interpolate <span class="keyword">import</span> BSpline</span><br></pre></td></tr></table></figure>
+href="/blog/advance.html#脚本相关">Python 进阶#脚本相关</a>) <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">from</span> scipy.interpolate <span class="keyword">import</span> BSpline</span><br></pre></td></tr></table></figure>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">import</span> pandas <span class="keyword">as</span> pd</span><br><span class="line">dataFrame = pd.DataFrame(array)</span><br></pre></td></tr></table></figure> 见 <a href="#idl-sav-文件读取">IDL sav 文件读取</a>
 <br><br></li>
 <li>括号内换行不用换行符 <br><br></li>
@@ -620,7 +620,7 @@ class="headerlink"></a>list, tuple, dict, set</h3>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line">s = &#123;<span class="number">3</span>, <span class="number">2</span>, <span class="number">1</span>, <span class="number">3</span>&#125;  <span class="comment"># set, 将自动排序并去除重复, 常用于 for 循环</span></span><br><span class="line">s  <span class="comment"># 不能用 s[i] 来索引</span></span><br></pre></td></tr></table></figure>
 <pre><code>&#123;1, 2, 3&#125;</code></pre>
 <p>set 不可索引, 但可用作 for 循环. 见 <a
-href="/advance.html#循环-迭代器-生成器">Python 进阶#迭代器</a></p>
+href="/blog/advance.html#循环-迭代器-生成器">Python 进阶#迭代器</a></p>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">for</span> i <span class="keyword">in</span> s:</span><br><span class="line">    <span class="built_in">print</span>(i)</span><br></pre></td></tr></table></figure>
 <pre><code>1
 2
@@ -633,7 +633,7 @@ href="/advance.html#循环-迭代器-生成器">Python 进阶#迭代器</a></p>
 <h3 id="相关工具"><a href="#相关工具"
 class="headerlink"></a>相关工具</h3>
 <h4 id="pip"><a href="#pip" class="headerlink"></a>pip</h4>
-<p><img data-src='/main/logo-large.72ad8bf1.svg' /></p>
+<p><img data-src='/blog/main/logo-large.72ad8bf1.svg' /></p>
 <blockquote>
 <p>The <strong>Python Package Index (PyPI)</strong> is a repository of
 software for the Python programming language.<br/> PyPI helps you find
@@ -642,34 +642,34 @@ and install software developed and shared by the Python community.<br/>
 </blockquote>
 <figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">$ pip install &lt;pkg_name&gt;</span><br></pre></td></tr></table></figure>
 <p>    (其他命令见 <a
-href="/installpy.html#用-pip-安装-python-包">Python 安装和配置#用 pip
+href="/blog/installpy.html#用-pip-安装-python-包">Python 安装和配置#用 pip
 安装 python 包</a>)</p>
 <h4 id="anaconda"><a href="#anaconda"
 class="headerlink"></a>Anaconda</h4>
-<p><img data-src='/main/DataScienceLibraries-01.png' />
-<img data-src='/main/Conda-DistributionDiagram-01.png' /></p>
-<p><img data-src='/main/Conda — Conda documentation.png' /></p>
+<p><img data-src='/blog/main/DataScienceLibraries-01.png' />
+<img data-src='/blog/main/Conda-DistributionDiagram-01.png' /></p>
+<p><img data-src='/blog/main/Conda — Conda documentation.png' /></p>
 <p><strong>Anaconda</strong> (https://www.anaconda.com/)<br> 安装好的
 conda 包含独立于系统的 python 版本, 一部分已编译好的包, pip 工具,
 以及不同环境的子目录.<br/> 可根据需要切换不同的 conda 环境以使用不同的
 python 版本或不同的包的组合.</p>
 <figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">$ conda install &lt;pkg_name&gt;</span><br></pre></td></tr></table></figure>
-<p>其他命令见 <a href="/installpy.html#使用-conda-命令">Python
+<p>其他命令见 <a href="/blog/installpy.html#使用-conda-命令">Python
 安装和配置#使用 conda 命令</a><br> 详细说明见 <a
-href="/advance.html#anaconda">Python 进阶#Anaconda</a></p>
+href="/blog/advance.html#anaconda">Python 进阶#Anaconda</a></p>
 <h4 id="ipython-jupyter"><a href="#ipython-jupyter"
 class="headerlink"></a>IPython &amp; Jupyter</h4>
-<p><img style='float: center;' data-src='/main/IPython.png' /></p>
+<p><img style='float: center;' data-src='/blog/main/IPython.png' /></p>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="comment"># Have a look (ipython)</span></span><br><span class="line">!cd &amp;&amp; gnome-terminal --window-<span class="keyword">with</span>-profile=<span class="string">&#x27;lydia_white&#x27;</span></span><br><span class="line">!sleep <span class="number">0.5</span> &amp;&amp; xdotool <span class="built_in">type</span> --delay <span class="number">200</span> <span class="string">&quot;ipython&quot;</span> &amp;&amp; xdotool key Return</span><br><span class="line">!sleep <span class="number">3</span> &amp;&amp; xdotool <span class="built_in">type</span> --delay <span class="number">200</span> <span class="string">&quot;!idl&quot;</span> &amp;&amp; xdotool key Return</span><br><span class="line">!sleep <span class="number">3</span> &amp;&amp; xdotool key Ctrl+d</span><br><span class="line">!sleep <span class="number">1</span> &amp;&amp; xdotool <span class="built_in">type</span> --delay <span class="number">200</span> <span class="string">&quot;!csh -c sswidl&quot;</span> &amp;&amp; xdotool key Return</span><br></pre></td></tr></table></figure>
 <center>
 <a href="http://jupyter.org/" class="uri">http://jupyter.org/</a>
 </center>
-<p><img style='float: center;' data-src='/main/jupyterlogo.png' /></p>
+<p><img style='float: center;' data-src='/blog/main/jupyterlogo.png' /></p>
 <center>
 <a href="https://nbviewer.jupyter.org/"
 class="uri">https://nbviewer.jupyter.org/</a>
 </center>
-<p><img style='float: center;' data-src='/main/nbviewer.png' /></p>
+<p><img style='float: center;' data-src='/blog/main/nbviewer.png' /></p>
 <p>参考文档 <a href="http://jupyter-notebook.readthedocs.io/en/stable/"
 class="uri">http://jupyter-notebook.readthedocs.io/en/stable/</a></p>
 <ul>
@@ -687,13 +687,13 @@ class="headerlink"></a>NumPy, SciPy</h3>
 <center>
 <a href="https://www.scipy.org" class="uri">https://www.scipy.org</a>
 </center>
-<p><img data-src='/main/SciPy.png' /></p>
+<p><img data-src='/blog/main/SciPy.png' /></p>
 <center>
 <a href="http://scikit-image.org"
 class="uri">http://scikit-image.org</a>
 </center>
-<p><img data-src='/main/scikitlogo.png' />
-<img data-src='/main/skimage01.png' /></p>
+<p><img data-src='/blog/main/scikitlogo.png' />
+<img data-src='/blog/main/skimage01.png' /></p>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">import</span> numpy <span class="keyword">as</span> np</span><br></pre></td></tr></table></figure>
 <p>导入包的不同方式将在各例子中看到.</p>
 <p>参考:</p>
@@ -801,15 +801,15 @@ class="uri">https://docs.scipy.org/doc/numpy/user/basics.creation.html#arrays-cr
 <p>更多数组操作见 numpy 官网 <a
 href="https://docs.scipy.org/doc/numpy/reference/routines.array-manipulation.html"
 class="uri">https://docs.scipy.org/doc/numpy/reference/routines.array-manipulation.html</a>
-矩阵操作见 <a href="/advance.html#矩阵">Python 进阶#矩阵</a></p>
+矩阵操作见 <a href="/blog/advance.html#矩阵">Python 进阶#矩阵</a></p>
 <h3 id="matplotlib"><a href="#matplotlib"
 class="headerlink"></a>Matplotlib</h3>
 <ul>
 <li><p>官方示例 <a href="https://matplotlib.org/tutorials/index.html"
 class="uri">https://matplotlib.org/tutorials/index.html</a>
-<img data-src='/main/Matplotlib.png' />
-<img data-src='/main/annotation_demo2_00.png' />
-<img data-src='/main/contour_demo_05.png' /></p></li>
+<img data-src='/blog/main/Matplotlib.png' />
+<img data-src='/blog/main/annotation_demo2_00.png' />
+<img data-src='/blog/main/contour_demo_05.png' /></p></li>
 <li><p>官方教程 <a
 href="https://matplotlib.org/tutorials/introductory/usage.html"
 class="uri">https://matplotlib.org/tutorials/introductory/usage.html</a></p></li>
@@ -832,12 +832,12 @@ href="https://matplotlib.org/examples/color/colormaps_reference.html"
 class="uri">https://matplotlib.org/examples/color/colormaps_reference.html</a></li>
 <li>legend <a href="https://matplotlib.org/users/legend_guide.html"
 class="uri">https://matplotlib.org/users/legend_guide.html</a> <br>
-<img data-src='/main/named_colors.png' /></li>
+<img data-src='/blog/main/named_colors.png' /></li>
 </ul>
 <h3 id="天文相关包"><a href="#天文相关包"
 class="headerlink"></a>天文相关包</h3>
 <h4 id="astropy"><a href="#astropy" class="headerlink"></a>Astropy</h4>
-<p><img data-src='/main/astropy_banner.svg' /></p>
+<p><img data-src='/blog/main/astropy_banner.svg' /></p>
 <p>官方文档 <a href="http://docs.astropy.org/en/stable/index.html"
 class="uri">http://docs.astropy.org/en/stable/index.html</a></p>
 <p>坐标系统 <a
@@ -848,10 +848,10 @@ class="uri">http://docs.astropy.org/en/stable/coordinates/index.html</a></p>
 href="https://python4astronomers.github.io/astropy/astropy.html"
 class="uri">https://python4astronomers.github.io/astropy/astropy.html</a></p>
 <h4 id="sunpy"><a href="#sunpy" class="headerlink"></a>SunPy</h4>
-<p><img data-src='/main/Screenshot_20180625-005924.png' />
-<img data-src='/main/sphx_glr_lat_lon_lines_001.png' />
-<img data-src='/main/sphx_glr_submaps_and_cropping_001.png' /></p>
-<p><br> HMI 示例见 <a href="/advance.html#sunpy-示例">Python 进阶#SunPy
+<p><img data-src='/blog/main/Screenshot_20180625-005924.png' />
+<img data-src='/blog/main/sphx_glr_lat_lon_lines_001.png' />
+<img data-src='/blog/main/sphx_glr_submaps_and_cropping_001.png' /></p>
+<p><br> HMI 示例见 <a href="/blog/advance.html#sunpy-示例">Python 进阶#SunPy
 示例</a><br> <a href="https://github.com/lydiazly/scripts-sunpy"
 class="uri">https://github.com/lydiazly/scripts-sunpy</a></p>
 <p><br><br> 参考:</p>
@@ -880,7 +880,7 @@ class="uri">http://docs.sunpy.org/en/stable/guide/acquiring_data/fido.html</a></
 <pre><code>/home/lydia/miniconda3/lib/python3.6/site-packages/sunpy/map/sources/sdo.py:48: SunpyDeprecationWarning: Use Matplotlib to load the colormaps
   self.plot_settings[&#39;cmap&#39;] = cm.get_cmap(self._get_cmap_name())</code></pre>
 <figure>
-<img data-src="/main/main_126_1.png" alt="png" />
+<img data-src="/blog/main/main_126_1.png" alt="png" />
 <figcaption aria-hidden="true">png</figcaption>
 </figure>
 <p>获取一些常数:</p>
@@ -1001,10 +1001,10 @@ Space Telescope (HST), James Webb Space Telescope (JWST), and others.
 <br><br></li>
 <li>PyCharm <a href="https://www.jetbrains.com/pycharm/"
 class="uri">https://www.jetbrains.com/pycharm/</a>
-<img data-src='/main/pycharm.jpg' > <br><br></li>
+<img data-src='/blog/main/pycharm.jpg' > <br><br></li>
 <li>Jupyterlab <a href="http://jupyterlab.readthedocs.io/en/stable/"
 class="uri">http://jupyterlab.readthedocs.io/en/stable/</a>
-<img data-src='/main/jupyterlab.png' ></li>
+<img data-src='/blog/main/jupyterlab.png' ></li>
 </ul>
 ]]></content>
       <categories>
@@ -1017,14 +1017,14 @@ class="uri">http://jupyterlab.readthedocs.io/en/stable/</a>
   </entry>
   <entry>
     <title>Example: Downloading Data Using Fido</title>
-    <url>//fido.html</url>
+    <url>/blog/fido.html</url>
     <content><![CDATA[<p>
 <a class="btn" href="https://github.com/lydiazly/python-intro/raw/master/notebooks/fido.zip"><i class="fa fa-download fa-fw"></i>Jupyter Notebook</a>
 </p>
 <p>Reference <a
 href="http://docs.sunpy.org/en/stable/guide/acquiring_data/fido.html"
 class="uri">http://docs.sunpy.org/en/stable/guide/acquiring_data/fido.html</a></p>
-<p>See also: <a href="/jsoc.html">Example: downloading data from
+<p>See also: <a href="/blog/jsoc.html">Example: downloading data from
 JSOC</a></p>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">import</span> astropy.units <span class="keyword">as</span> u</span><br><span class="line"></span><br><span class="line"><span class="keyword">from</span> sunpy.net <span class="keyword">import</span> Fido, attrs</span><br></pre></td></tr></table></figure>
 <p>To be clear, here we use <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">from</span> sunpy.net <span class="keyword">import</span> Fido, attrs</span><br></pre></td></tr></table></figure> instead of examples in <a
@@ -1776,7 +1776,7 @@ class="headerlink"></a>Downloading data</h2>
   </entry>
   <entry>
     <title>Python 进阶 (lecture for Solar Group)</title>
-    <url>//advance.html</url>
+    <url>/blog/advance.html</url>
     <content><![CDATA[<p>
 <a class="btn" href="https://github.com/lydiazly/python-intro/raw/master/notebooks/python-intro.zip"><i class="fa fa-download fa-fw"></i>Jupyter Notebook</a>
 <wbr> <a class="btn" href="https://pan.baidu.com/s/1nwsIcDr?pwd=s5re"><i class="fa fa-download fa-fw"></i>FITS Data</a>
@@ -1806,7 +1806,7 @@ dependencies between packages and platforms.<br>
 href="https://jakevdp.github.io/blog/2016/08/25/conda-myths-and-misconceptions/)"
 class="uri">https://jakevdp.github.io/blog/2016/08/25/conda-myths-and-misconceptions/)</a>
 <span id="more"></span></p>
-<p><img data-src='/advance/Screenshot_20180617-181206.png' width='650'/></p>
+<p><img data-src='/blog/advance/Screenshot_20180617-181206.png' width='650'/></p>
 <ul>
 <li>python 位置 (未使用 conda 时)</li>
 </ul>
@@ -2033,12 +2033,12 @@ class="uri">http://pythontutor.com/</a></p>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line">%reload_ext nbtutor</span><br></pre></td></tr></table></figure>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line">%%nbtutor -r -f</span><br><span class="line">l1= (<span class="number">0</span>)</span><br><span class="line">l2 = (<span class="number">0</span>,)</span><br></pre></td></tr></table></figure>
 <p><a href="http://t.cn/Rg9J3bf">网页版演示</a></p>
-<p><img data-src='/advance/nbtutor1.png' width='550'/></p>
+<p><img data-src='/blog/advance/nbtutor1.png' width='550'/></p>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line">%%nbtutor -r -f -i</span><br><span class="line">a = <span class="number">3</span></span><br><span class="line">b = <span class="number">4</span></span><br><span class="line">t = (<span class="number">1</span>, <span class="number">2</span>, [a, b]) <span class="comment"># list in tuple</span></span><br><span class="line">a = <span class="string">&#x27;x&#x27;</span> <span class="comment"># change element in list</span></span><br><span class="line">t[<span class="number">2</span>][<span class="number">0</span>] = <span class="string">&#x27;xx&#x27;</span> <span class="comment"># change element in tuple</span></span><br></pre></td></tr></table></figure>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="built_in">print</span>(t)</span><br></pre></td></tr></table></figure>
 <pre><code>(1, 2, [&#39;xx&#39;, 4])</code></pre>
 <p><a href="http://t.cn/Rg9idUn">网页版演示</a></p>
-<p><img data-src='/advance/nbtutor2.png' width='550'/></p>
+<p><img data-src='/blog/advance/nbtutor2.png' width='550'/></p>
 <h3 id="包含判断的单行循环"><a href="#包含判断的单行循环"
 class="headerlink"></a>包含判断的单行循环</h3>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line">l = [<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>, <span class="number">4</span>, <span class="number">5</span>]</span><br><span class="line">[i <span class="keyword">for</span> i <span class="keyword">in</span> l <span class="keyword">if</span> i &gt; <span class="number">2</span>]</span><br></pre></td></tr></table></figure>
@@ -2095,7 +2095,7 @@ class="headerlink"></a>命名空间和变量作用域</h3>
 <p><a
 href="https://sebastianraschka.com/Articles/2014_python_scope_and_namespaces.html"
 class="uri">https://sebastianraschka.com/Articles/2014_python_scope_and_namespaces.html</a></p>
-<p><img data-src='/advance/scope_resolution_1.png' width='400' /></p>
+<p><img data-src='/blog/advance/scope_resolution_1.png' width='400' /></p>
 <ul>
 <li>Built-in Functions <a
 href="https://docs.python.org/3/library/functions.html"
@@ -2311,7 +2311,7 @@ class="headerlink"></a>Matplotlib</h2>
 href="https://matplotlib.org/tutorials/introductory/usage.html"
 class="uri">https://matplotlib.org/tutorials/introductory/usage.html</a></li>
 </ul>
-<p><img data-src='/advance/anatomy.png' width='600' /></p>
+<p><img data-src='/blog/advance/anatomy.png' width='600' /></p>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line">fig = plt.gcf() <span class="comment"># current figure</span></span><br><span class="line">ax = plt.gca()  <span class="comment"># current `Axes`</span></span><br><span class="line">im = plt.gci()  <span class="comment"># current artist(图像内容), 可由诸如 plt.imshow(...) 得到</span></span><br></pre></td></tr></table></figure>
 <ul>
 <li><p>得到当前 backend: <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="meta">&gt;&gt;&gt; </span><span class="keyword">import</span> matplotlib.pyplot <span class="keyword">as</span> plt</span><br><span class="line"><span class="meta">&gt;&gt;&gt; </span>plt.get_backend()</span><br></pre></td></tr></table></figure> 或 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="meta">&gt;&gt;&gt; </span><span class="keyword">import</span> maplotlib <span class="keyword">as</span> mpl</span><br><span class="line"><span class="meta">&gt;&gt;&gt; </span>mpl.get_backend()</span><br></pre></td></tr></table></figure></p></li>
@@ -2352,16 +2352,16 @@ class="uri">https://matplotlib.org/mpl_toolkits/mplot3d/tutorial.html</a></li>
 class="headerlink"></a>示例文件</h3>
 <ul>
 <li><p>读取 fits, submap, 作图 <a
-href="/example_plothmi.html">example_plothmi</a></p></li>
+href="/blog/example_plothmi.html">example_plothmi</a></p></li>
 <li><p>投影 <a
-href="/example_projection.html">example_projection</a></p></li>
-<li><p>下载数据 <a href="/fido.html">fido</a>, <a
-href="/jsoc.html">jsoc</a></p></li>
+href="/blog/example_projection.html">example_projection</a></p></li>
+<li><p>下载数据 <a href="/blog/fido.html">fido</a>, <a
+href="/blog/jsoc.html">jsoc</a></p></li>
 </ul>
 <p>注意: 这些例子只是提供一个使用参考, 不一定是最优的.</p>
 <h3 id="示例中的-fits-读取方法"><a href="#示例中的-fits-读取方法"
 class="headerlink"></a>示例中的 fits 读取方法</h3>
-<p>更多 FITS 的读取方法参见 <a href="/main.html#fits-文件读取">Python
+<p>更多 FITS 的读取方法参见 <a href="/blog/main.html#fits-文件读取">Python
 简易教程#FITS-文件读取</a><br> 另见 <a
 href="http://docs.astropy.org/en/stable/io/fits/usage/scripts.html">Astropy
 的命令行工具</a></p>
@@ -2379,7 +2379,7 @@ href="http://docs.astropy.org/en/stable/io/fits/usage/scripts.html">Astropy
 <p><code>smap.data[i, j]</code> 中的 i 为 Y 轴, 单位为 pixel:</p>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">import</span> matplotlib.pyplot <span class="keyword">as</span> plt</span><br><span class="line">plt.imshow(smap.data[<span class="number">0</span>:<span class="number">2000</span>, :], origin=<span class="string">&#x27;lower&#x27;</span>);</span><br><span class="line">plt.show()</span><br></pre></td></tr></table></figure>
 <figure>
-<img data-src="/advance/advance_205_0.png" alt="png" />
+<img data-src="/blog/advance/advance_205_0.png" alt="png" />
 <figcaption aria-hidden="true">png</figcaption>
 </figure>
 <h3 id="关于-scaled-image-data"><a href="#关于-scaled-image-data"
@@ -2584,7 +2584,7 @@ class="headerlink"></a>语法对比</h3>
 <h2 id="插值-拟合"><a href="#插值-拟合" class="headerlink"></a>插值,
 拟合</h2>
 <p>选择不限于这里列举的包, 以后也可能会有更合适的方法出现.</p>
-<p>相关安装见 <a href="/installpy.html#其他">Python 安装和配置</a></p>
+<p>相关安装见 <a href="/blog/installpy.html#其他">Python 安装和配置</a></p>
 <h3 id="插值"><a href="#插值" class="headerlink"></a>插值</h3>
 <ul>
 <li><p>numpy <figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">f = interp1d(x, y, kind=&#x27;cubic&#x27;[, fill_value=&#x27;extrapolate&#x27;])</span><br><span class="line">x2 = np.linspace(...)</span><br><span class="line">y2 = f(x2)</span><br></pre></td></tr></table></figure> 见 <a
@@ -2601,7 +2601,7 @@ class="uri">http://peakutils.readthedocs.io/en/latest/</a></li>
 <p>官方例图
 (http://peakutils.readthedocs.io/en/latest/tutorial_a.html):</p>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">import</span> peakutils</span><br><span class="line">indexes = peakutils.indexes(y, thres=<span class="number">0.5</span>, min_dist=<span class="number">30</span>)</span><br></pre></td></tr></table></figure>
-<p><img data-src='/advance/tut_a_2.png' width='500' /></p>
+<p><img data-src='/blog/advance/tut_a_2.png' width='500' /></p>
 <p>Enhancing the resolution by interpolation: <figure class="highlight python"><table><tr><td class="code"><pre><span class="line">peaks_x = peakutils.interpolate(x, y, ind=indexes)</span><br></pre></td></tr></table></figure></p>
 <h3 id="拟合"><a href="#拟合" class="headerlink"></a>拟合</h3>
 <ul>
@@ -2644,7 +2644,7 @@ href="http://lmfit.github.io/lmfit-py/builtin_models.html#example-1-fit-peak-dat
     C(amplitude, gamma) =  0.821
     C(sigma, amplitude) = -0.651</code></pre>
 <figure>
-<img data-src="/advance/advance_279_1.png" alt="png" />
+<img data-src="/blog/advance/advance_279_1.png" alt="png" />
 <figcaption aria-hidden="true">png</figcaption>
 </figure>
 <p>多个模型叠加:</p>
@@ -2652,13 +2652,13 @@ href="http://lmfit.github.io/lmfit-py/builtin_models.html#example-1-fit-peak-dat
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line">%%capture output</span><br><span class="line">%matplotlib inline</span><br><span class="line">%run examples/lmfits/fit_peaks.py</span><br></pre></td></tr></table></figure>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line">output.outputs[<span class="number">0</span>]</span><br></pre></td></tr></table></figure>
 <figure>
-<img data-src="/advance/advance_283_0.png" alt="png" />
+<img data-src="/blog/advance/advance_283_0.png" alt="png" />
 <figcaption aria-hidden="true">png</figcaption>
 </figure>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line">%%capture output</span><br><span class="line">%matplotlib inline</span><br><span class="line">%run examples/lmfits/fit_peaks_components.py</span><br></pre></td></tr></table></figure>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line">output.outputs[<span class="number">0</span>]</span><br></pre></td></tr></table></figure>
 <figure>
-<img data-src="/advance/advance_285_0.png" alt="png" />
+<img data-src="/blog/advance/advance_285_0.png" alt="png" />
 <figcaption aria-hidden="true">png</figcaption>
 </figure>
 <p>自定义模型的方法见 <a
@@ -2685,7 +2685,7 @@ class="uri">https://github.com/lgpage/nbtutor</a></p>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="built_in">print</span>(<span class="built_in">id</span>(a), <span class="built_in">id</span>(b), <span class="built_in">id</span>(c), <span class="built_in">id</span>(d))</span><br></pre></td></tr></table></figure>
 <pre><code>23284866388232 23284866388232 23284855519880 23284856061064</code></pre>
 <p><a href="http://t.cn/RgK1OHf">网页版演示</a></p>
-<p><img data-src='/advance/nbtutor3.png' width='550'/></p>
+<p><img data-src='/blog/advance/nbtutor3.png' width='550'/></p>
 <ul>
 <li>对于 dict 的情况</li>
 </ul>
@@ -2693,7 +2693,7 @@ class="uri">https://github.com/lgpage/nbtutor</a></p>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="built_in">print</span>(<span class="built_in">id</span>(a), <span class="built_in">id</span>(b), <span class="built_in">id</span>(c), <span class="built_in">id</span>(d))</span><br></pre></td></tr></table></figure>
 <pre><code>22492371132064 22492371132064 22492397510376 22492397507280</code></pre>
 <p><a href="http://t.cn/RgKrHOx">网页版演示</a></p>
-<p><img data-src='/advance/nbtutor4.png' width='550'/></p>
+<p><img data-src='/blog/advance/nbtutor4.png' width='550'/></p>
 <ul>
 <li>对于 set 的情况</li>
 </ul>
@@ -2701,7 +2701,7 @@ class="uri">https://github.com/lgpage/nbtutor</a></p>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="built_in">print</span>(<span class="built_in">id</span>(a), <span class="built_in">id</span>(b), <span class="built_in">id</span>(c), <span class="built_in">id</span>(d))</span><br></pre></td></tr></table></figure>
 <pre><code>22492476895528 22492476895528 22492476895304 22492374233384</code></pre>
 <p><a href="http://t.cn/RgKd3E7">网页版演示</a></p>
-<p><img data-src='/advance/nbtutor5.png' width='550'/></p>
+<p><img data-src='/blog/advance/nbtutor5.png' width='550'/></p>
 <ul>
 <li>对于 numpy 的情况</li>
 </ul>
@@ -2935,7 +2935,7 @@ class="uri">https://portal.hdfgroup.org/display/HDF5/Introduction+to+HDF5</a></p
 <p>相关包: <code>h5py</code> 或 <code>pandas</code> +
 <code>pytables</code>
 (http://www.pytables.org/usersguide/datatypes.html)</p>
-<p>安装见 <a href="/installpy.html#其他">Python 安装和配置</a></p>
+<p>安装见 <a href="/blog/installpy.html#其他">Python 安装和配置</a></p>
 <ul>
 <li>查看</li>
 </ul>
@@ -3111,14 +3111,14 @@ complib='zlib', complevel=9</td>
 <h4 id="读取-cdf-文件"><a href="#读取-cdf-文件"
 class="headerlink"></a>读取 CDF 文件</h4>
 <p>相关包 <code>cdflib</code>, 安装见 <a
-href="/installpy.html#其他">Python 安装和配置#其他</a>
+href="/blog/installpy.html#其他">Python 安装和配置#其他</a>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">import</span> cdflib</span><br><span class="line">f = cdflib.CDF(<span class="string">&quot;&lt;filename&gt;.cdf&quot;</span>)</span><br><span class="line">f.cdf_info()  <span class="comment"># 总体信息</span></span><br><span class="line">f.varinq(<span class="string">&#x27;&lt;key&gt;&#x27;</span>)  <span class="comment"># 变量信息</span></span><br><span class="line">f.varget(<span class="string">&#x27;&lt;key&gt;&#x27;</span>)  <span class="comment"># 值</span></span><br><span class="line">f.close()</span><br></pre></td></tr></table></figure></p>
 <h3 id="numpy-to-vtk"><a href="#numpy-to-vtk"
 class="headerlink"></a>NumPy to VTK</h3>
 <p>参考 <a
 href="https://pyscience.wordpress.com/2014/09/06/numpy-to-vtk-converting-your-numpy-arrays-to-vtk-arrays-and-files/"
 class="uri">https://pyscience.wordpress.com/2014/09/06/numpy-to-vtk-converting-your-numpy-arrays-to-vtk-arrays-and-files/</a><br>
-以及 <a href="/installpy.html#其他">Python 安装和配置</a> <br><br>
+以及 <a href="/blog/installpy.html#其他">Python 安装和配置</a> <br><br>
 e.g.<br> 运行 <a
 href="https://github.com/lydiazly/python-intro/blob/master/examples/field2dvtk.py">examples/field2dvtk.py</a>
 ,<br> 打开Paraview, 选择 state 文件 'field2d.pvsm', 再选择数据文件
@@ -3153,7 +3153,7 @@ class="uri">https://www.paraview.org/ParaView/Doc/Nightly/www/py-doc/index.html<
 <p>也可以使用文件头 <code>#!/usr/bin/env pvbatch</code>,
 加执行权限后直接执行: <figure class="highlight sh"><table><tr><td class="code"><pre><span class="line">./myscript.py</span><br></pre></td></tr></table></figure> 注意: 打包的 paraview 所使用的
 python 是 paraview 自带的 python2.7</p>
-<p><img data-src='/advance/Screenshot_20180618-151438.png' width='700' /></p>
+<p><img data-src='/blog/advance/Screenshot_20180618-151438.png' width='700' /></p>
 <ul>
 <li>常用语句:</li>
 </ul>
@@ -3254,7 +3254,7 @@ class="uri">http://python4astronomers.github.io</a></p>
   </entry>
   <entry>
     <title>IDL 8.7 Python Bridge 试用</title>
-    <url>/2018-07-25-IDL-8.7.html</url>
+    <url>/blog/2018-07-25-IDL-8.7.html</url>
     <content><![CDATA[<p>在 <a href="http://harrisgeospatial.com">HARRIS 官网</a> 申请了 <a
 href="http://harrisgeospatial.com/docs/WhatsNew.html">IDL 8.7</a> 的
 Linux 版本试用, 咨询客服之后终于收到了链接.</p>
@@ -3357,12 +3357,12 @@ libuuid.so.1, 版本较低, 使用系统的 libuuid.so.1 即可解决.</p>
   </entry>
   <entry>
     <title>Example: Plot HMI</title>
-    <url>//example_plothmi.html</url>
+    <url>/blog/example_plothmi.html</url>
     <content><![CDATA[<p>
 <a class="btn" href="https://github.com/lydiazly/python-intro/raw/master/notebooks/example_hmi.zip"><i class="fa fa-download fa-fw"></i>Jupyter Notebook</a>
 <wbr> <a class="btn" href="https://pan.baidu.com/s/1nwsIcDr?pwd=s5re"><i class="fa fa-download fa-fw"></i>Example Data</a> <wbr> <a class="btn" href="https://github.com/lydiazly/python-intro/raw/master/sunpy-modules.zip"><i class="fa fa-download fa-fw"></i>User Module</a><nobr>
 (<a href="https://github.com/lydiazly/scripts-sunpy/tree/master/modules">source</a>
-/ <a href="/usr_sunpy.html">doc</a>)
+/ <a href="/blog/usr_sunpy.html">doc</a>)
 </p>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">from</span> __future__ <span class="keyword">import</span> division, print_function</span><br><span class="line"></span><br><span class="line"><span class="comment"># Reload user modules automatically</span></span><br><span class="line"><span class="comment"># %load_ext autoreload</span></span><br><span class="line"><span class="comment"># %autoreload 2</span></span><br><span class="line"></span><br><span class="line"><span class="comment"># notebook, inline, ...</span></span><br><span class="line">%matplotlib notebook</span><br><span class="line"></span><br><span class="line"><span class="keyword">from</span> astropy.coordinates <span class="keyword">import</span> SkyCoord</span><br><span class="line"><span class="keyword">import</span> astropy.units <span class="keyword">as</span> u</span><br><span class="line"><span class="keyword">import</span> matplotlib.pyplot <span class="keyword">as</span> plt</span><br><span class="line"><span class="keyword">import</span> numpy <span class="keyword">as</span> np</span><br><span class="line"><span class="keyword">import</span> sunpy.<span class="built_in">map</span></span><br><span class="line"><span class="keyword">from</span> copy <span class="keyword">import</span> deepcopy</span><br><span class="line"></span><br><span class="line"><span class="comment"># To use user modules</span></span><br><span class="line"><span class="keyword">import</span> sys</span><br><span class="line">sys.path.append(<span class="string">&#x27;../modules&#x27;</span>)</span><br><span class="line"></span><br><span class="line"><span class="comment"># print(&#x27;Python version: %s&#x27; % sys.version.split(&#x27;(&#x27;)[0])  # Python version: 3.6.6 |Anaconda, Inc.| </span></span><br><span class="line"><span class="comment"># print(&#x27;SunPy version: %s&#x27; % sunpy.__version__)  # SunPy version: 0.9.3</span></span><br></pre></td></tr></table></figure>
 <span id="more"></span>
@@ -3462,7 +3462,7 @@ array([[nan, nan, nan, ..., nan, nan, nan],
 [ Observation] (lon, lat, radius) = (0 deg, 7.089 deg, 1.51197e+11 m)</code></pre>
 <p>A quick look:</p>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line">mapbz.peek()</span><br></pre></td></tr></table></figure>
-<p><img data-src="/example_plothmi/plothmi1.png" width="640"></p>
+<p><img data-src="/blog/example_plothmi/plothmi1.png" width="640"></p>
 <h2 id="plot"><a href="#plot" class="headerlink"></a>Plot</h2>
 <p><a
 href="https://docs.sunpy.org/en/stable/guide/plotting.html?highlight=peek#plotting-maps-with-wcsaxes"
@@ -3470,7 +3470,7 @@ class="uri">https://docs.sunpy.org/en/stable/guide/plotting.html?highlight=peek#
 <p>User function <code>plot_map()</code> will invoke <code>plot()</code>
 of sunpy.</p>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">from</span> usr_sunpy <span class="keyword">import</span> plot_map</span><br><span class="line"></span><br><span class="line">fig1 = plt.figure(figsize=(<span class="number">8</span>, <span class="number">6</span>), dpi=<span class="number">100</span>)</span><br><span class="line">ax1 = fig1.add_subplot(<span class="number">111</span>, projection=mapbz)</span><br><span class="line"><span class="comment"># This plot function will simply invoke mapbz.plot(), if keyword `coords` is not specified.</span></span><br><span class="line">plot_map(mapbz, ax=ax1, vmin=-<span class="number">2000.</span>, vmax=<span class="number">2000.</span>)</span><br><span class="line"></span><br><span class="line"><span class="comment"># Properties</span></span><br><span class="line">mapbz.draw_limb(axes=ax1, color=<span class="string">&#x27;b&#x27;</span>, linewidth=<span class="number">1.5</span>)  <span class="comment"># default zorder=100 in `draw_limb()`</span></span><br><span class="line">ax1.plot_coord(mapbz.center, <span class="string">&#x27;rx&#x27;</span>, markersize=<span class="number">10</span>, linewidth=<span class="number">1.5</span>, label=<span class="string">&#x27;Image center&#x27;</span>)</span><br><span class="line"><span class="keyword">try</span>:</span><br><span class="line">    ax1.plot_coord(center, <span class="string">&#x27;bx&#x27;</span>, markersize=<span class="number">10</span>, linewidth=<span class="number">1.5</span>, label=<span class="string">&#x27;Disk center&#x27;</span>)</span><br><span class="line"><span class="keyword">except</span>:</span><br><span class="line">    <span class="keyword">pass</span></span><br><span class="line">ax1.legend(loc=<span class="string">&#x27;upper right&#x27;</span>, fontsize=<span class="number">8</span>, markerscale=<span class="number">0.6</span>);</span><br><span class="line"><span class="comment"># fig1.savefig(&#x27;example_plothmi_disk.png&#x27;, dpi=200, bbox_inches=&#x27;tight&#x27;)</span></span><br></pre></td></tr></table></figure>
-<p><img data-src="/example_plothmi/plothmi2.png" width="800"></p>
+<p><img data-src="/blog/example_plothmi/plothmi2.png" width="800"></p>
 <h2 id="submap"><a href="#submap" class="headerlink"></a>Submap</h2>
 <p><a
 href="http://docs.sunpy.org/en/v0.9.3/code_ref/map.html?highlight=peek#sunpy.map.mapbase.GenericMap.submap"
@@ -3490,13 +3490,13 @@ bottom_left has shape (2,).</p>
 <pre><code>Submap: ([300. 800.], [-500. -100.]) arcsec  (833 x 666)</code></pre>
 <p><strong><code>draw_rectangle(bottom_left, width, height, axes=None, **kwargs)</code></strong></p>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">from</span> usr_sunpy <span class="keyword">import</span> plot_map</span><br><span class="line"></span><br><span class="line">fig1 = plt.figure(figsize=(<span class="number">8</span>, <span class="number">6</span>), dpi=<span class="number">100</span>)</span><br><span class="line">ax1 = fig1.add_subplot(<span class="number">111</span>, projection=mapbz)</span><br><span class="line">plot_map(mapbz, ax=ax1, vmin=-<span class="number">2000.</span>, vmax=<span class="number">2000.</span>, grid_color=<span class="string">&#x27;w&#x27;</span>)</span><br><span class="line"></span><br><span class="line"><span class="comment"># mapbz.draw_limb(axes=ax1, color=&#x27;b&#x27;, linewidth=1.5)</span></span><br><span class="line">mapbz.draw_rectangle(subcoord[<span class="number">0</span>], xrange[<span class="number">1</span>]-xrange[<span class="number">0</span>], yrange[<span class="number">1</span>]-yrange[<span class="number">0</span>], axes=ax1, color=<span class="string">&#x27;yellow&#x27;</span>, linewidth=<span class="number">1.5</span>)</span><br><span class="line"></span><br><span class="line"><span class="comment"># Specify xlim, ylim by pixels</span></span><br><span class="line"><span class="comment"># lim_arcsec = ((-1000.1, 1000.1) * u.arcsec, (-1000.1, 1000.1) * u.arcsec)</span></span><br><span class="line"><span class="comment"># lim_pix = mapbz.world_to_pixel(SkyCoord(*lim_arcsec, frame=mapbz.coordinate_frame))  # pix</span></span><br><span class="line"><span class="comment"># ax1.set_xlim(lim_pix[0].value)  # pix</span></span><br><span class="line"><span class="comment"># ax1.set_ylim(lim_pix[1].value);  # pix</span></span><br><span class="line"></span><br><span class="line"><span class="comment"># Clip NaNs</span></span><br><span class="line">valid_index = np.where(np.isfinite(mapbz.data))</span><br><span class="line">ax1.set_xlim((valid_index[<span class="number">0</span>].<span class="built_in">min</span>()-<span class="number">100</span>, valid_index[<span class="number">0</span>].<span class="built_in">max</span>()+<span class="number">100</span>))  <span class="comment"># pix</span></span><br><span class="line">ax1.set_ylim((valid_index[<span class="number">1</span>].<span class="built_in">min</span>()-<span class="number">100</span>, valid_index[<span class="number">1</span>].<span class="built_in">max</span>()+<span class="number">100</span>));  <span class="comment"># pix</span></span><br></pre></td></tr></table></figure>
-<p><img data-src="/example_plothmi/plothmi3.png" width="800"></p>
+<p><img data-src="/blog/example_plothmi/plothmi3.png" width="800"></p>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">from</span> usr_sunpy <span class="keyword">import</span> plot_map, plot_vmap</span><br><span class="line"></span><br><span class="line">fig2 = plt.figure(figsize=(<span class="number">9</span>, <span class="number">6</span>), dpi=<span class="number">100</span>)</span><br><span class="line">ax2 = fig2.add_subplot(<span class="number">111</span>, projection=smapbz)</span><br><span class="line">im2 = plot_map(smapbz, ax=ax2, vmin=-<span class="number">2000.</span>, vmax=<span class="number">2000.</span>, grid=<span class="number">10</span>*u.deg, title=mapbz.latex_name+<span class="string">&#x27; (submap)&#x27;</span>)</span><br><span class="line">plot_vmap(smapbx, smapby, smapbz, ax2, cmin=<span class="number">20.</span>, vmax=<span class="number">500.</span>, cmap=<span class="string">&#x27;binary&#x27;</span>,</span><br><span class="line">          scale_units=<span class="string">&#x27;xy&#x27;</span>, scale=<span class="number">1</span>/<span class="number">0.05</span>, minlength=<span class="number">0.02</span>);</span><br></pre></td></tr></table></figure>
-<p><img data-src="/example_plothmi/plothmi4.png" width="900"></p>
+<p><img data-src="/blog/example_plothmi/plothmi4.png" width="900"></p>
 <h3 id="without-disambiguation"><a href="#without-disambiguation"
 class="headerlink"></a>Without disambiguation:</h3>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">from</span> usr_sunpy <span class="keyword">import</span> plot_map, plot_vmap</span><br><span class="line"></span><br><span class="line">fig2 = plt.figure(figsize=(<span class="number">9</span>, <span class="number">6</span>), dpi=<span class="number">100</span>)</span><br><span class="line">ax2 = fig2.add_subplot(<span class="number">111</span>, projection=smapbz)</span><br><span class="line">im2 = plot_map(smapbz, ax=ax2, vmin=-<span class="number">2000.</span>, vmax=<span class="number">2000.</span>, grid=<span class="number">10</span>*u.deg, title=mapbz.latex_name+<span class="string">&#x27; (submap)&#x27;</span>)</span><br><span class="line">plot_vmap(smapbx, smapby, smapbz, ax2, cmin=<span class="number">20.</span>, vmax=<span class="number">500.</span>, cmap=<span class="string">&#x27;binary&#x27;</span>,</span><br><span class="line">          scale_units=<span class="string">&#x27;xy&#x27;</span>, scale=<span class="number">1</span>/<span class="number">0.05</span>, minlength=<span class="number">0.02</span>);</span><br></pre></td></tr></table></figure>
-<p><img data-src="/example_plothmi/plothmi5.png" width="900"></p>
+<p><img data-src="/blog/example_plothmi/plothmi5.png" width="900"></p>
 ]]></content>
       <categories>
         <category>Lecture Topics</category>
@@ -3510,12 +3510,12 @@ class="headerlink"></a>Without disambiguation:</h3>
   </entry>
   <entry>
     <title>Example: Projection</title>
-    <url>//example_projection.html</url>
+    <url>/blog/example_projection.html</url>
     <content><![CDATA[<p>
 <a class="btn" href="https://github.com/lydiazly/python-intro/raw/master/notebooks/example_hmi.zip"><i class="fa fa-download fa-fw"></i>Jupyter Notebook</a>
 <wbr> <a class="btn" href="https://pan.baidu.com/s/1nwsIcDr?pwd=s5re"><i class="fa fa-download fa-fw"></i>Example Data</a> <wbr> <a class="btn" href="https://github.com/lydiazly/python-intro/raw/master/sunpy-modules.zip"><i class="fa fa-download fa-fw"></i>User Module</a><nobr>
 (<a href="https://github.com/lydiazly/scripts-sunpy/tree/master/modules">source</a>
-/ <a href="/usr_sunpy.html">doc</a>)
+/ <a href="/blog/usr_sunpy.html">doc</a>)
 </p>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">from</span> __future__ <span class="keyword">import</span> division, print_function</span><br><span class="line"></span><br><span class="line"><span class="comment"># Reload user modules automatically</span></span><br><span class="line"><span class="comment"># %load_ext autoreload</span></span><br><span class="line"><span class="comment"># %autoreload 2</span></span><br><span class="line"></span><br><span class="line"><span class="comment"># notebook, inline, ...</span></span><br><span class="line">%matplotlib notebook</span><br><span class="line"></span><br><span class="line"><span class="keyword">from</span> astropy.coordinates <span class="keyword">import</span> SkyCoord</span><br><span class="line"><span class="keyword">import</span> astropy.units <span class="keyword">as</span> u</span><br><span class="line"><span class="keyword">import</span> matplotlib.pyplot <span class="keyword">as</span> plt</span><br><span class="line"><span class="keyword">import</span> numpy <span class="keyword">as</span> np</span><br><span class="line"><span class="keyword">import</span> sunpy.<span class="built_in">map</span></span><br><span class="line"><span class="keyword">from</span> copy <span class="keyword">import</span> deepcopy</span><br><span class="line"></span><br><span class="line"><span class="comment"># To use user modules</span></span><br><span class="line"><span class="keyword">import</span> sys</span><br><span class="line">sys.path.append(<span class="string">&#x27;../modules&#x27;</span>)</span><br><span class="line"></span><br><span class="line"><span class="comment"># print(&#x27;Python version: %s&#x27; % sys.version.split(&#x27;(&#x27;)[0])  # Python version: 3.6.6 |Anaconda, Inc.|</span></span><br><span class="line"><span class="comment"># print(&#x27;SunPy version: %s&#x27; % sunpy.__version__)  # SunPy version: 0.9.3</span></span><br></pre></td></tr></table></figure>
 <span id="more"></span>
@@ -3535,16 +3535,16 @@ r_sun    = 1582.4919633333334 pix</code></pre>
 <h2 id="submap"><a href="#submap" class="headerlink"></a>Submap</h2>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line">xrange = (<span class="number">500.</span>,<span class="number">800.</span>) * u.arcsec</span><br><span class="line">yrange = (-<span class="number">450.</span>,-<span class="number">200.</span>) * u.arcsec</span><br><span class="line"></span><br><span class="line">subcoord = SkyCoord(xrange, yrange, frame=mapbz.coordinate_frame)</span><br><span class="line">smapbx = mapbx.submap(subcoord)</span><br><span class="line">smapby = mapby.submap(subcoord)</span><br><span class="line">smapbz = mapbz.submap(subcoord)</span><br><span class="line"><span class="built_in">print</span>(<span class="string">&#x27;Submap: (%s, %s) arcsec  (%d x %d)&#x27;</span></span><br><span class="line">      % (xrange.value, yrange.value, *smapbz.data.shape[::-<span class="number">1</span>]))</span><br><span class="line"></span><br><span class="line"><span class="keyword">from</span> usr_sunpy <span class="keyword">import</span> plot_map</span><br><span class="line">fig1 = plt.figure(figsize=(<span class="number">8</span>, <span class="number">6</span>), dpi=<span class="number">100</span>)</span><br><span class="line">ax1 = fig1.add_subplot(<span class="number">111</span>, projection=mapbz)</span><br><span class="line">plot_map(mapbz, ax=ax1, vmin=-<span class="number">2000.</span>, vmax=<span class="number">2000.</span>, grid_color=<span class="string">&#x27;w&#x27;</span>)</span><br><span class="line">mapbz.draw_rectangle(subcoord[<span class="number">0</span>], xrange[<span class="number">1</span>]-xrange[<span class="number">0</span>], yrange[<span class="number">1</span>]-yrange[<span class="number">0</span>], axes=ax1, color=<span class="string">&#x27;yellow&#x27;</span>, linewidth=<span class="number">1.5</span>)</span><br><span class="line"></span><br><span class="line"><span class="comment"># Specify xlim, ylim by pixels</span></span><br><span class="line"><span class="comment"># lim_arcsec = ((-1000.1, 1000.1) * u.arcsec, (-1000.1, 1000.1) * u.arcsec)</span></span><br><span class="line"><span class="comment"># lim_pix = mapbz.world_to_pixel(SkyCoord(*lim_arcsec, frame=mapbz.coordinate_frame))  # pix</span></span><br><span class="line"><span class="comment"># ax1.set_xlim(lim_pix[0].value)  # pix</span></span><br><span class="line"><span class="comment"># ax1.set_ylim(lim_pix[1].value);  # pix</span></span><br><span class="line"></span><br><span class="line"><span class="comment"># Clip NaNs</span></span><br><span class="line">valid_index = np.where(np.isfinite(mapbz.data))</span><br><span class="line">ax1.set_xlim((valid_index[<span class="number">0</span>].<span class="built_in">min</span>()-<span class="number">100</span>, valid_index[<span class="number">0</span>].<span class="built_in">max</span>()+<span class="number">100</span>))  <span class="comment"># pix</span></span><br><span class="line">ax1.set_ylim((valid_index[<span class="number">1</span>].<span class="built_in">min</span>()-<span class="number">100</span>, valid_index[<span class="number">1</span>].<span class="built_in">max</span>()+<span class="number">100</span>));  <span class="comment"># pix</span></span><br></pre></td></tr></table></figure>
 <pre><code>Submap: ([500. 800.], [-450. -200.]) arcsec  (500 x 417)</code></pre>
-<p><img data-src="/example_projection/projection1.png" width="800"></p>
+<p><img data-src="/blog/example_projection/projection1.png" width="800"></p>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">from</span> usr_sunpy <span class="keyword">import</span> plot_map, plot_vmap</span><br><span class="line"></span><br><span class="line">iskip, jskip = (<span class="number">12</span>, <span class="number">12</span>)</span><br><span class="line"></span><br><span class="line">fig2 = plt.figure(figsize=(<span class="number">9</span>, <span class="number">6</span>), dpi=<span class="number">100</span>)</span><br><span class="line">ax2 = fig2.add_subplot(<span class="number">111</span>, projection=smapbz)</span><br><span class="line">im2 = plot_map(smapbz, ax=ax2, vmin=-<span class="number">2000.</span>, vmax=<span class="number">2000.</span>, grid=<span class="number">10</span>*u.deg, title=mapbz.latex_name+<span class="string">&#x27; (submap)&#x27;</span>)</span><br><span class="line">plot_vmap(smapbx, smapby, smapbz, ax2, iskip=iskip, jskip=jskip, cmin=<span class="number">50.</span>, vmax=<span class="number">500.</span>, cmap=<span class="string">&#x27;binary&#x27;</span>,</span><br><span class="line">          scale_units=<span class="string">&#x27;xy&#x27;</span>, scale=<span class="number">1</span>/<span class="number">0.05</span>, minlength=<span class="number">0.02</span>);</span><br></pre></td></tr></table></figure>
-<p><img data-src="/example_projection/projection2.png" width="900"></p>
+<p><img data-src="/blog/example_projection/projection2.png" width="900"></p>
 <h2 id="projection"><a href="#projection"
 class="headerlink"></a>Projection</h2>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">from</span> usr_sunpy <span class="keyword">import</span> image_to_helio</span><br><span class="line"></span><br><span class="line">hx, hy = image_to_helio(smapbz)</span><br><span class="line">smapbx_h, smapby_h, smapbz_h = image_to_helio(smapbx, smapby, smapbz)</span><br><span class="line"></span><br><span class="line"><span class="built_in">print</span>(<span class="string">&#x27;(xmin, xmax) = (%9.3f, %9.3f) arcsec\n(ymin, ymax) = (%9.3f, %9.3f) arcsec&#x27;</span> %</span><br><span class="line">      (hx.<span class="built_in">min</span>(), hx.<span class="built_in">max</span>(), hy.<span class="built_in">min</span>(), hy.<span class="built_in">min</span>()))</span><br></pre></td></tr></table></figure>
 <pre><code>(xmin, xmax) = ( -251.988,   251.988) arcsec
 (ymin, ymax) = ( -156.811,  -156.811) arcsec</code></pre>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line">iskip, jskip = (<span class="number">10</span>, <span class="number">10</span>)</span><br><span class="line"></span><br><span class="line">fig3 = plt.figure(figsize=(<span class="number">9</span>, <span class="number">4.5</span>), dpi=<span class="number">100</span>)</span><br><span class="line">ax3 = fig3.add_subplot(<span class="number">111</span>)</span><br><span class="line">im3 = plot_map(smapbz_h, ax=ax3, coords=(hx, hy), cmap=<span class="string">&#x27;gray&#x27;</span>,</span><br><span class="line">               vmin=-<span class="number">2000.</span>, vmax=<span class="number">2000.</span>, title=mapbz.latex_name+<span class="string">&#x27; (projected)&#x27;</span>)</span><br><span class="line">plot_vmap(smapbx_h, smapby_h, smapbz_h, ax3, coords=(hx, hy),</span><br><span class="line">          iskip=iskip, jskip=jskip, cmin=<span class="number">100.</span>, vmax=<span class="number">300.</span>, cmap=<span class="string">&#x27;binary&#x27;</span>,</span><br><span class="line">          scale_units=<span class="string">&#x27;xy&#x27;</span>, scale=<span class="number">1</span>/<span class="number">0.04</span>, minlength=<span class="number">0.02</span>);</span><br><span class="line"></span><br><span class="line"><span class="comment"># Properties</span></span><br><span class="line">ax3.grid(<span class="literal">True</span>, ls=<span class="string">&#x27;:&#x27;</span>, alpha=<span class="number">0.8</span>)</span><br><span class="line">ax3.set_xlim((-<span class="number">170</span>,<span class="number">170</span>))  <span class="comment"># arcsec</span></span><br><span class="line">ax3.set_ylim((-<span class="number">110</span>,<span class="number">100</span>));  <span class="comment"># arcsec</span></span><br></pre></td></tr></table></figure>
-<p><img data-src="/example_projection/projection3.png" width="900"></p>
+<p><img data-src="/blog/example_projection/projection3.png" width="900"></p>
 ]]></content>
       <categories>
         <category>Lecture Topics</category>
@@ -3558,7 +3558,7 @@ class="headerlink"></a>Projection</h2>
   </entry>
   <entry>
     <title>Example: Downloading Data From JSOC</title>
-    <url>//jsoc.html</url>
+    <url>/blog/jsoc.html</url>
     <content><![CDATA[<p>
 <a class="btn" href="https://github.com/lydiazly/python-intro/raw/master/notebooks/fido.zip"><i class="fa fa-download fa-fw"></i>Jupyter Notebook</a>
 </p>
@@ -3578,7 +3578,7 @@ class="uri">https://github.com/kbg/drms</a> - <a
 href="http://drms.readthedocs.io/en/stable/tutorial.html"
 class="uri">http://drms.readthedocs.io/en/stable/tutorial.html</a></p>
 <h3 id="series"><a href="#series" class="headerlink"></a>Series</h3>
-<p><img data-src='/jsoc/hmi01.png'/></p>
+<p><img data-src='/blog/jsoc/hmi01.png'/></p>
 <p>Import the <code>drms</code> module and create an instance of the
 <code>drms.Client</code> class:</p>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">import</span> drms</span><br><span class="line">c = drms.Client()</span><br></pre></td></tr></table></figure>
@@ -4070,7 +4070,7 @@ class="headerlink"></a>Indexing</h4>
 <li><p>First index: client (still necessary even if results are only
 found for a single client)</p></li>
 <li><p>Second index: rows (must be <strong>iterable</strong>, different
-from [<a href="/fido.html">Example: downloading data using
+from [<a href="/blog/fido.html">Example: downloading data using
 Fido</a>])</p></li>
 </ul>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line">response[<span class="number">1</span>]</span><br></pre></td></tr></table></figure>
@@ -4952,12 +4952,12 @@ class="uri">http://jsoc.stanford.edu/ajax/lookdata.html</a></p>
 href="http://jsoc.stanford.edu/ajax/register_email.html">register your
 email first</a> :</li>
 </ul>
-<p><img data-src='/jsoc/hmi03-1.png' width='800' /></p>
+<p><img data-src='/blog/jsoc/hmi03-1.png' width='800' /></p>
 <p>Example of <a
 href="http://jsoc.stanford.edu/ajax/lookdata.html">online JSOC
 interface</a> :</p>
-<p><img data-src='/jsoc/hmi02.png' width='900' /></p>
-<p><img data-src='/jsoc/hmi03-2.png' width='900' /></p>
+<p><img data-src='/blog/jsoc/hmi02.png' width='900' /></p>
+<p><img data-src='/blog/jsoc/hmi03-2.png' width='900' /></p>
 <p>Use <figure class="highlight python"><table><tr><td class="code"><pre><span class="line">attrs.jsoc.Segment(<span class="string">&#x27;...&#x27;</span>) &amp;  attrs.jsoc.&lt;attr&gt;(<span class="string">&#x27;...&#x27;</span>) ...</span><br></pre></td></tr></table></figure> <figure class="highlight python"><table><tr><td class="code"><pre><span class="line">attrs.jsoc.Segment(<span class="string">&#x27;...&#x27;</span>) |  attrs.jsoc.&lt;attr&gt;(<span class="string">&#x27;...&#x27;</span>) ...</span><br></pre></td></tr></table></figure> or <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">from</span> sunpy.net.attr <span class="keyword">import</span> AttrAnd, AttrOr</span><br></pre></td></tr></table></figure> <figure class="highlight python"><table><tr><td class="code"><pre><span class="line">AttrAnd(<span class="built_in">list</span>(<span class="built_in">map</span>(attrs.jsoc.&lt;attr&gt;, &lt;<span class="built_in">list</span>&gt;)))</span><br></pre></td></tr></table></figure>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line">AttrOr(<span class="built_in">list</span>(<span class="built_in">map</span>(attrs.jsoc.&lt;attr&gt;, &lt;<span class="built_in">list</span>&gt;)))</span><br></pre></td></tr></table></figure> to pass multiple attributes.</p>
 <p>Note: &gt; The attributes which support
@@ -5134,13 +5134,13 @@ HMI_SIDE1
   </entry>
   <entry>
     <title>SunPy Scripts Updates</title>
-    <url>/2018-10-14-sunpy-scripts-updates.html</url>
+    <url>/blog/2018-10-14-sunpy-scripts-updates.html</url>
     <content><![CDATA[<p>Update:</p>
 <p>
 <a class="btn" href="https://github.com/lydiazly/python-intro/raw/master/notebooks/example_hmi.zip"><i class="fa fa-download fa-fw"></i>Jupyter Notebook</a>
 <wbr> <a class="btn" href="https://pan.baidu.com/s/1nwsIcDr?pwd=s5re"><i class="fa fa-download fa-fw"></i>Example Data</a> <wbr> <a class="btn" href="https://github.com/lydiazly/python-intro/raw/master/sunpy-modules.zip"><i class="fa fa-download fa-fw"></i>User Module</a><nobr>
 (<a href="https://github.com/lydiazly/scripts-sunpy/tree/master/modules">source</a>
-/ <a href="/usr_sunpy.html">doc</a>)
+/ <a href="/blog/usr_sunpy.html">doc</a>)
 </p>
 <p>[ Tested ]</p>
 <p>Ubuntu 16.04 LTS</p>
@@ -5190,7 +5190,7 @@ to a dict.</li>
   </entry>
   <entry>
     <title>Python Notes: Invoke Variables From Scripts in Interactive Mode</title>
-    <url>/2018-10-15-scripts-and-interactive-mode.html</url>
+    <url>/blog/2018-10-15-scripts-and-interactive-mode.html</url>
     <content><![CDATA[<p>目的是从交互环境调用脚本产生的变量, 可用于调试脚本和测试数据等等.</p>
 <p>比如当前目录下有一个包含如下内容的脚本:</p>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="comment">#!/usr/bin/env python</span></span><br><span class="line">a=<span class="number">1</span></span><br><span class="line"><span class="built_in">print</span>(<span class="string">&#x27;a =&#x27;</span>, a)</span><br></pre></td></tr></table></figure>
@@ -5235,7 +5235,7 @@ interactive mode</h3>
   </entry>
   <entry>
     <title>使用 pickle 模块存取 dict</title>
-    <url>/2018-10-20-pickle.html</url>
+    <url>/blog/2018-10-20-pickle.html</url>
     <content><![CDATA[<p>Python 自带一个存取 dict 到二进制文件的工具 <a
 href="https://docs.python.org/3/library/pickle.html">pickle</a>,
 支持数值型的 key (<a
@@ -5261,26 +5261,26 @@ href="https://docs.scipy.org/doc/numpy/reference/generated/numpy.savez_compresse
 <hr />
 <p>其他数据存取教程:</p>
 <ul>
-<li><a href="/main.html#常见数据文件读写">Python 简易教程 (lecture for
+<li><a href="/blog/main.html#常见数据文件读写">Python 简易教程 (lecture for
 Solar Group)</a>
 <ul>
-<li><a href="/main.html#一般情况">一般情况</a></li>
-<li><a href="/main.html#txt-csv-文件读写">txt, csv 文件读写</a></li>
-<li><a href="/main.html#numpy-save-文件读写">numpy save
+<li><a href="/blog/main.html#一般情况">一般情况</a></li>
+<li><a href="/blog/main.html#txt-csv-文件读写">txt, csv 文件读写</a></li>
+<li><a href="/blog/main.html#numpy-save-文件读写">numpy save
 文件读写</a></li>
-<li><a href="/main.html#idl-sav-文件读取">IDL sav 文件读取</a></li>
-<li><a href="/main.html#fits-文件读取">FITS 文件读取</a></li>
+<li><a href="/blog/main.html#idl-sav-文件读取">IDL sav 文件读取</a></li>
+<li><a href="/blog/main.html#fits-文件读取">FITS 文件读取</a></li>
 </ul></li>
-<li><a href="/advance.html#其他格式文件读写">Python 进阶 (lecture for
+<li><a href="/blog/advance.html#其他格式文件读写">Python 进阶 (lecture for
 Solar Group)</a>
 <ul>
-<li><a href="/advance.html#用-pandas-读-csv">用 pandas 读 csv</a></li>
-<li><a href="/advance.html#fortran-二进制文件读写">Fortran
+<li><a href="/blog/advance.html#用-pandas-读-csv">用 pandas 读 csv</a></li>
+<li><a href="/blog/advance.html#fortran-二进制文件读写">Fortran
 二进制文件读写</a></li>
-<li><a href="/advance.html#hdf5-文件读写-ncdf-cdf-文件读取">HDF5
+<li><a href="/blog/advance.html#hdf5-文件读写-ncdf-cdf-文件读取">HDF5
 文件读写, NCDF, CDF 文件读取</a></li>
-<li><a href="/advance.html#numpy-to-vtk">NumPy to VTK</a></li>
-<li><a href="/advance.html#matlab-mat-文件读写">Matlab mat
+<li><a href="/blog/advance.html#numpy-to-vtk">NumPy to VTK</a></li>
+<li><a href="/blog/advance.html#matlab-mat-文件读写">Matlab mat
 文件读写</a></li>
 </ul></li>
 </ul>
@@ -5294,7 +5294,7 @@ Solar Group)</a>
   </entry>
   <entry>
     <title>Pandas sep=&#39;&#92;s+&#39; 的问题</title>
-    <url>/2018-12-04-pandas-sep.html</url>
+    <url>/blog/2018-12-04-pandas-sep.html</url>
     <content><![CDATA[<p>Pandas 的 <code>read_table</code> (<a
 href="https://pandas.pydata.org/pandas-docs/stable/generated/pandas.read_table.html">官方文档</a>)
 和 <code>read_csv</code> (<a
@@ -5320,7 +5320,7 @@ engine.</p>
 <code>quoting=3</code> (即使用 <code>csv.QUOTE_NONE</code>)</p>
 <hr />
 <p>Pandas 的读取方法简单介绍参见: <a
-href="/advance.html#用-pandas-读-csv">用 pandas 读 csv</a></p>
+href="/blog/advance.html#用-pandas-读-csv">用 pandas 读 csv</a></p>
 ]]></content>
       <categories>
         <category>Python Tips</category>
@@ -5332,7 +5332,7 @@ href="/advance.html#用-pandas-读-csv">用 pandas 读 csv</a></p>
   </entry>
   <entry>
     <title>Limit the memory usage in Windows 10 WSL2</title>
-    <url>/2022-07-16-Limit-memory-usage-in-Windows-10-WSL2.html</url>
+    <url>/blog/2022-07-16-Limit-memory-usage-in-Windows-10-WSL2.html</url>
     <content><![CDATA[<h2 id="limit-the-memory-usage"><a href="#limit-the-memory-usage"
 class="headerlink"></a>Limit the memory usage</h2>
 <p>It was annoying that WSL2 was always eating up my poor RAM. The
@@ -5375,7 +5375,7 @@ found):</p>
   </entry>
   <entry>
     <title>New Web App: Star Path Viewer</title>
-    <url>//website-star-path-viewer.html</url>
+    <url>/blog/website-star-path-viewer.html</url>
     <content><![CDATA[<p><img alt="thumbnail" data-src="https://stardial-astro.github.io/star-path-data/images/star-path-viewer_thumbnail.png" width="480"></p>
 <p>We formed a team named Stardial and published our first website: <a
 href="https://star-path-viewer.pages.dev">Star Path Viewer</a>. This is
@@ -5406,7 +5406,7 @@ repository</a> for more infomation.</p>
   </entry>
   <entry>
     <title>JSOC Download Example</title>
-    <url>//jsoc-download-example.html</url>
+    <url>/blog/jsoc-download-example.html</url>
     <content><![CDATA[<p>
 <a class="btn" href="https://github.com/lydiazly/python-intro/raw/master/notebooks/fido.zip"><i class="fa fa-download fa-fw"></i>Jupyter Notebook</a>
 </p>

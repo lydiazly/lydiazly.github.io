@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Lydia&#39;s notes</title>
-  <icon>https://lydiazly.github.io/icon.png</icon>
+  <icon>https://lydiazly.github.io/blog/icon.png</icon>
   <subtitle>Tips about Python and Linux.</subtitle>
-  <link href="https://lydiazly.github.io/atom.xml" rel="self"/>
+  <link href="https://lydiazly.github.io/blog/atom.xml" rel="self"/>
   
-  <link href="https://lydiazly.github.io/"/>
+  <link href="https://lydiazly.github.io/blog/"/>
   <updated>2024-09-19T03:49:39.000Z</updated>
-  <id>https://lydiazly.github.io/</id>
+  <id>https://lydiazly.github.io/blog/</id>
   
   <author>
     <name>Lydia Zhang</name>
@@ -18,8 +18,8 @@
   
   <entry>
     <title>New Web App: Star Path Viewer</title>
-    <link href="https://lydiazly.github.io/website-star-path-viewer"/>
-    <id>https://lydiazly.github.io/website-star-path-viewer</id>
+    <link href="https://lydiazly.github.io/blog/website-star-path-viewer"/>
+    <id>https://lydiazly.github.io/blog/website-star-path-viewer</id>
     <published>2024-09-19T03:49:39.000Z</published>
     <updated>2024-09-19T03:49:39.000Z</updated>
     
@@ -34,19 +34,19 @@
     
     
     
-    <category term="Web" scheme="https://lydiazly.github.io/categories/Web/"/>
+    <category term="Web" scheme="https://lydiazly.github.io/blog/categories/Web/"/>
     
     
-    <category term="python" scheme="https://lydiazly.github.io/tags/python/"/>
+    <category term="python" scheme="https://lydiazly.github.io/blog/tags/python/"/>
     
-    <category term="astronomy" scheme="https://lydiazly.github.io/tags/astronomy/"/>
+    <category term="astronomy" scheme="https://lydiazly.github.io/blog/tags/astronomy/"/>
     
   </entry>
   
   <entry>
     <title>Limit the memory usage in Windows 10 WSL2</title>
-    <link href="https://lydiazly.github.io/2022-07-16-Limit-memory-usage-in-Windows-10-WSL2"/>
-    <id>https://lydiazly.github.io/2022-07-16-Limit-memory-usage-in-Windows-10-WSL2</id>
+    <link href="https://lydiazly.github.io/blog/2022-07-16-Limit-memory-usage-in-Windows-10-WSL2"/>
+    <id>https://lydiazly.github.io/blog/2022-07-16-Limit-memory-usage-in-Windows-10-WSL2</id>
     <published>2022-07-16T21:56:11.000Z</published>
     <updated>2022-07-16T21:56:11.000Z</updated>
     
@@ -68,19 +68,19 @@ file:&lt;/p&gt;
     
     
     
-    <category term="Miscellaneous" scheme="https://lydiazly.github.io/categories/Miscellaneous/"/>
+    <category term="Miscellaneous" scheme="https://lydiazly.github.io/blog/categories/Miscellaneous/"/>
     
     
-    <category term="wsl2" scheme="https://lydiazly.github.io/tags/wsl2/"/>
+    <category term="wsl2" scheme="https://lydiazly.github.io/blog/tags/wsl2/"/>
     
-    <category term="powershell" scheme="https://lydiazly.github.io/tags/powershell/"/>
+    <category term="powershell" scheme="https://lydiazly.github.io/blog/tags/powershell/"/>
     
   </entry>
   
   <entry>
     <title>Pandas sep=&#39;&#92;s+&#39; 的问题</title>
-    <link href="https://lydiazly.github.io/2018-12-04-pandas-sep"/>
-    <id>https://lydiazly.github.io/2018-12-04-pandas-sep</id>
+    <link href="https://lydiazly.github.io/blog/2018-12-04-pandas-sep"/>
+    <id>https://lydiazly.github.io/blog/2018-12-04-pandas-sep</id>
     <published>2018-12-05T01:00:03.000Z</published>
     <updated>2018-12-05T01:00:03.000Z</updated>
     
@@ -97,19 +97,19 @@ href=&quot;https://pandas.pydata.org/pandas-docs/stable/generated/pandas.read_cs
     
     
     
-    <category term="Python Tips" scheme="https://lydiazly.github.io/categories/Python-Tips/"/>
+    <category term="Python Tips" scheme="https://lydiazly.github.io/blog/categories/Python-Tips/"/>
     
     
-    <category term="python" scheme="https://lydiazly.github.io/tags/python/"/>
+    <category term="python" scheme="https://lydiazly.github.io/blog/tags/python/"/>
     
-    <category term="pandas" scheme="https://lydiazly.github.io/tags/pandas/"/>
+    <category term="pandas" scheme="https://lydiazly.github.io/blog/tags/pandas/"/>
     
   </entry>
   
   <entry>
     <title>使用 pickle 模块存取 dict</title>
-    <link href="https://lydiazly.github.io/2018-10-20-pickle"/>
-    <id>https://lydiazly.github.io/2018-10-20-pickle</id>
+    <link href="https://lydiazly.github.io/blog/2018-10-20-pickle"/>
+    <id>https://lydiazly.github.io/blog/2018-10-20-pickle</id>
     <published>2018-10-20T23:41:13.000Z</published>
     <updated>2018-10-20T23:41:13.000Z</updated>
     
@@ -126,17 +126,17 @@ href=&quot;https://docs.scipy.org/doc/numpy/reference/generated/numpy.savez_comp
     
     
     
-    <category term="Python Tips" scheme="https://lydiazly.github.io/categories/Python-Tips/"/>
+    <category term="Python Tips" scheme="https://lydiazly.github.io/blog/categories/Python-Tips/"/>
     
     
-    <category term="python" scheme="https://lydiazly.github.io/tags/python/"/>
+    <category term="python" scheme="https://lydiazly.github.io/blog/tags/python/"/>
     
   </entry>
   
   <entry>
     <title>Python Notes: Invoke Variables From Scripts in Interactive Mode</title>
-    <link href="https://lydiazly.github.io/2018-10-15-scripts-and-interactive-mode"/>
-    <id>https://lydiazly.github.io/2018-10-15-scripts-and-interactive-mode</id>
+    <link href="https://lydiazly.github.io/blog/2018-10-15-scripts-and-interactive-mode"/>
+    <id>https://lydiazly.github.io/blog/2018-10-15-scripts-and-interactive-mode</id>
     <published>2018-10-16T05:46:01.000Z</published>
     <updated>2018-10-16T05:46:01.000Z</updated>
     
@@ -147,17 +147,17 @@ href=&quot;https://docs.scipy.org/doc/numpy/reference/generated/numpy.savez_comp
     
     
     
-    <category term="Python Tips" scheme="https://lydiazly.github.io/categories/Python-Tips/"/>
+    <category term="Python Tips" scheme="https://lydiazly.github.io/blog/categories/Python-Tips/"/>
     
     
-    <category term="python" scheme="https://lydiazly.github.io/tags/python/"/>
+    <category term="python" scheme="https://lydiazly.github.io/blog/tags/python/"/>
     
   </entry>
   
   <entry>
     <title>Example: Projection</title>
-    <link href="https://lydiazly.github.io/example_projection"/>
-    <id>https://lydiazly.github.io/example_projection</id>
+    <link href="https://lydiazly.github.io/blog/example_projection"/>
+    <id>https://lydiazly.github.io/blog/example_projection</id>
     <published>2018-10-14T23:06:31.000Z</published>
     <updated>2018-10-14T23:06:31.000Z</updated>
     
@@ -172,23 +172,23 @@ href=&quot;https://docs.scipy.org/doc/numpy/reference/generated/numpy.savez_comp
     
     
     
-    <category term="Lecture Topics" scheme="https://lydiazly.github.io/categories/Lecture-Topics/"/>
+    <category term="Lecture Topics" scheme="https://lydiazly.github.io/blog/categories/Lecture-Topics/"/>
     
     
-    <category term="python" scheme="https://lydiazly.github.io/tags/python/"/>
+    <category term="python" scheme="https://lydiazly.github.io/blog/tags/python/"/>
     
-    <category term="jupyter" scheme="https://lydiazly.github.io/tags/jupyter/"/>
+    <category term="jupyter" scheme="https://lydiazly.github.io/blog/tags/jupyter/"/>
     
-    <category term="sunpy" scheme="https://lydiazly.github.io/tags/sunpy/"/>
+    <category term="sunpy" scheme="https://lydiazly.github.io/blog/tags/sunpy/"/>
     
-    <category term="astronomy" scheme="https://lydiazly.github.io/tags/astronomy/"/>
+    <category term="astronomy" scheme="https://lydiazly.github.io/blog/tags/astronomy/"/>
     
   </entry>
   
   <entry>
     <title>Example: Plot HMI</title>
-    <link href="https://lydiazly.github.io/example_plothmi"/>
-    <id>https://lydiazly.github.io/example_plothmi</id>
+    <link href="https://lydiazly.github.io/blog/example_plothmi"/>
+    <id>https://lydiazly.github.io/blog/example_plothmi</id>
     <published>2018-10-14T23:06:23.000Z</published>
     <updated>2018-10-14T23:06:23.000Z</updated>
     
@@ -203,23 +203,23 @@ href=&quot;https://docs.scipy.org/doc/numpy/reference/generated/numpy.savez_comp
     
     
     
-    <category term="Lecture Topics" scheme="https://lydiazly.github.io/categories/Lecture-Topics/"/>
+    <category term="Lecture Topics" scheme="https://lydiazly.github.io/blog/categories/Lecture-Topics/"/>
     
     
-    <category term="python" scheme="https://lydiazly.github.io/tags/python/"/>
+    <category term="python" scheme="https://lydiazly.github.io/blog/tags/python/"/>
     
-    <category term="jupyter" scheme="https://lydiazly.github.io/tags/jupyter/"/>
+    <category term="jupyter" scheme="https://lydiazly.github.io/blog/tags/jupyter/"/>
     
-    <category term="sunpy" scheme="https://lydiazly.github.io/tags/sunpy/"/>
+    <category term="sunpy" scheme="https://lydiazly.github.io/blog/tags/sunpy/"/>
     
-    <category term="astronomy" scheme="https://lydiazly.github.io/tags/astronomy/"/>
+    <category term="astronomy" scheme="https://lydiazly.github.io/blog/tags/astronomy/"/>
     
   </entry>
   
   <entry>
     <title>SunPy Scripts Updates</title>
-    <link href="https://lydiazly.github.io/2018-10-14-sunpy-scripts-updates"/>
-    <id>https://lydiazly.github.io/2018-10-14-sunpy-scripts-updates</id>
+    <link href="https://lydiazly.github.io/blog/2018-10-14-sunpy-scripts-updates"/>
+    <id>https://lydiazly.github.io/blog/2018-10-14-sunpy-scripts-updates</id>
     <published>2018-10-14T08:07:46.000Z</published>
     <updated>2018-10-14T08:07:46.000Z</updated>
     
@@ -236,19 +236,19 @@ href=&quot;https://docs.scipy.org/doc/numpy/reference/generated/numpy.savez_comp
     
     
     
-    <category term="Lecture Topics" scheme="https://lydiazly.github.io/categories/Lecture-Topics/"/>
+    <category term="Lecture Topics" scheme="https://lydiazly.github.io/blog/categories/Lecture-Topics/"/>
     
     
-    <category term="python" scheme="https://lydiazly.github.io/tags/python/"/>
+    <category term="python" scheme="https://lydiazly.github.io/blog/tags/python/"/>
     
-    <category term="sunpy" scheme="https://lydiazly.github.io/tags/sunpy/"/>
+    <category term="sunpy" scheme="https://lydiazly.github.io/blog/tags/sunpy/"/>
     
   </entry>
   
   <entry>
     <title>JSOC Download Example</title>
-    <link href="https://lydiazly.github.io/jsoc-download-example"/>
-    <id>https://lydiazly.github.io/jsoc-download-example</id>
+    <link href="https://lydiazly.github.io/blog/jsoc-download-example"/>
+    <id>https://lydiazly.github.io/blog/jsoc-download-example</id>
     <published>2018-09-13T03:16:36.000Z</published>
     <updated>2018-09-13T03:16:36.000Z</updated>
     
@@ -261,23 +261,23 @@ href=&quot;https://docs.scipy.org/doc/numpy/reference/generated/numpy.savez_comp
     
     
     
-    <category term="Lecture Topics" scheme="https://lydiazly.github.io/categories/Lecture-Topics/"/>
+    <category term="Lecture Topics" scheme="https://lydiazly.github.io/blog/categories/Lecture-Topics/"/>
     
     
-    <category term="python" scheme="https://lydiazly.github.io/tags/python/"/>
+    <category term="python" scheme="https://lydiazly.github.io/blog/tags/python/"/>
     
-    <category term="jupyter" scheme="https://lydiazly.github.io/tags/jupyter/"/>
+    <category term="jupyter" scheme="https://lydiazly.github.io/blog/tags/jupyter/"/>
     
-    <category term="sunpy" scheme="https://lydiazly.github.io/tags/sunpy/"/>
+    <category term="sunpy" scheme="https://lydiazly.github.io/blog/tags/sunpy/"/>
     
-    <category term="astronomy" scheme="https://lydiazly.github.io/tags/astronomy/"/>
+    <category term="astronomy" scheme="https://lydiazly.github.io/blog/tags/astronomy/"/>
     
   </entry>
   
   <entry>
     <title>IDL 8.7 Python Bridge 试用</title>
-    <link href="https://lydiazly.github.io/2018-07-25-IDL-8.7"/>
-    <id>https://lydiazly.github.io/2018-07-25-IDL-8.7</id>
+    <link href="https://lydiazly.github.io/blog/2018-07-25-IDL-8.7"/>
+    <id>https://lydiazly.github.io/blog/2018-07-25-IDL-8.7</id>
     <published>2018-07-25T15:01:11.000Z</published>
     <updated>2018-07-25T15:01:11.000Z</updated>
     
@@ -298,23 +298,23 @@ href=&quot;https://www.harrisgeospatial.com/docs/Python.html&quot;&gt;Python Bri
     
     
     
-    <category term="Lecture Topics" scheme="https://lydiazly.github.io/categories/Lecture-Topics/"/>
+    <category term="Lecture Topics" scheme="https://lydiazly.github.io/blog/categories/Lecture-Topics/"/>
     
     
-    <category term="python" scheme="https://lydiazly.github.io/tags/python/"/>
+    <category term="python" scheme="https://lydiazly.github.io/blog/tags/python/"/>
     
-    <category term="install" scheme="https://lydiazly.github.io/tags/install/"/>
+    <category term="install" scheme="https://lydiazly.github.io/blog/tags/install/"/>
     
-    <category term="astronomy" scheme="https://lydiazly.github.io/tags/astronomy/"/>
+    <category term="astronomy" scheme="https://lydiazly.github.io/blog/tags/astronomy/"/>
     
-    <category term="idl" scheme="https://lydiazly.github.io/tags/idl/"/>
+    <category term="idl" scheme="https://lydiazly.github.io/blog/tags/idl/"/>
     
   </entry>
   
   <entry>
     <title>Example: Downloading Data From JSOC</title>
-    <link href="https://lydiazly.github.io/jsoc"/>
-    <id>https://lydiazly.github.io/jsoc</id>
+    <link href="https://lydiazly.github.io/blog/jsoc"/>
+    <id>https://lydiazly.github.io/blog/jsoc</id>
     <published>2018-07-13T00:09:47.000Z</published>
     <updated>2018-07-13T00:09:47.000Z</updated>
     
@@ -333,23 +333,23 @@ class=&quot;uri&quot;&gt;http://docs.sunpy.org/en/stable/guide/acquiring_data/js
     
     
     
-    <category term="Lecture Topics" scheme="https://lydiazly.github.io/categories/Lecture-Topics/"/>
+    <category term="Lecture Topics" scheme="https://lydiazly.github.io/blog/categories/Lecture-Topics/"/>
     
     
-    <category term="python" scheme="https://lydiazly.github.io/tags/python/"/>
+    <category term="python" scheme="https://lydiazly.github.io/blog/tags/python/"/>
     
-    <category term="jupyter" scheme="https://lydiazly.github.io/tags/jupyter/"/>
+    <category term="jupyter" scheme="https://lydiazly.github.io/blog/tags/jupyter/"/>
     
-    <category term="sunpy" scheme="https://lydiazly.github.io/tags/sunpy/"/>
+    <category term="sunpy" scheme="https://lydiazly.github.io/blog/tags/sunpy/"/>
     
-    <category term="astronomy" scheme="https://lydiazly.github.io/tags/astronomy/"/>
+    <category term="astronomy" scheme="https://lydiazly.github.io/blog/tags/astronomy/"/>
     
   </entry>
   
   <entry>
     <title>Example: Downloading Data Using Fido</title>
-    <link href="https://lydiazly.github.io/fido"/>
-    <id>https://lydiazly.github.io/fido</id>
+    <link href="https://lydiazly.github.io/blog/fido"/>
+    <id>https://lydiazly.github.io/blog/fido</id>
     <published>2018-07-12T05:10:47.000Z</published>
     <updated>2018-07-12T05:10:47.000Z</updated>
     
@@ -370,23 +370,23 @@ class=&quot;uri&quot;&gt;http://docs.sunpy.org/en/stable/guide/acquiring_data/js
     
     
     
-    <category term="Lecture Topics" scheme="https://lydiazly.github.io/categories/Lecture-Topics/"/>
+    <category term="Lecture Topics" scheme="https://lydiazly.github.io/blog/categories/Lecture-Topics/"/>
     
     
-    <category term="python" scheme="https://lydiazly.github.io/tags/python/"/>
+    <category term="python" scheme="https://lydiazly.github.io/blog/tags/python/"/>
     
-    <category term="jupyter" scheme="https://lydiazly.github.io/tags/jupyter/"/>
+    <category term="jupyter" scheme="https://lydiazly.github.io/blog/tags/jupyter/"/>
     
-    <category term="sunpy" scheme="https://lydiazly.github.io/tags/sunpy/"/>
+    <category term="sunpy" scheme="https://lydiazly.github.io/blog/tags/sunpy/"/>
     
-    <category term="astronomy" scheme="https://lydiazly.github.io/tags/astronomy/"/>
+    <category term="astronomy" scheme="https://lydiazly.github.io/blog/tags/astronomy/"/>
     
   </entry>
   
   <entry>
     <title>Python 进阶 (lecture for Solar Group)</title>
-    <link href="https://lydiazly.github.io/advance"/>
-    <id>https://lydiazly.github.io/advance</id>
+    <link href="https://lydiazly.github.io/blog/advance"/>
+    <id>https://lydiazly.github.io/blog/advance</id>
     <published>2018-07-03T04:46:13.000Z</published>
     <updated>2018-07-03T04:46:13.000Z</updated>
     
@@ -422,27 +422,27 @@ class=&quot;uri&quot;&gt;https://jakevdp.github.io/blog/2016/08/25/conda-myths-a
     
     
     
-    <category term="Lecture Topics" scheme="https://lydiazly.github.io/categories/Lecture-Topics/"/>
+    <category term="Lecture Topics" scheme="https://lydiazly.github.io/blog/categories/Lecture-Topics/"/>
     
     
-    <category term="python" scheme="https://lydiazly.github.io/tags/python/"/>
+    <category term="python" scheme="https://lydiazly.github.io/blog/tags/python/"/>
     
-    <category term="conda" scheme="https://lydiazly.github.io/tags/conda/"/>
+    <category term="conda" scheme="https://lydiazly.github.io/blog/tags/conda/"/>
     
-    <category term="jupyter" scheme="https://lydiazly.github.io/tags/jupyter/"/>
+    <category term="jupyter" scheme="https://lydiazly.github.io/blog/tags/jupyter/"/>
     
-    <category term="astropy" scheme="https://lydiazly.github.io/tags/astropy/"/>
+    <category term="astropy" scheme="https://lydiazly.github.io/blog/tags/astropy/"/>
     
-    <category term="sunpy" scheme="https://lydiazly.github.io/tags/sunpy/"/>
+    <category term="sunpy" scheme="https://lydiazly.github.io/blog/tags/sunpy/"/>
     
-    <category term="astronomy" scheme="https://lydiazly.github.io/tags/astronomy/"/>
+    <category term="astronomy" scheme="https://lydiazly.github.io/blog/tags/astronomy/"/>
     
   </entry>
   
   <entry>
     <title>Python 简易教程 (lecture for Solar Group)</title>
-    <link href="https://lydiazly.github.io/main"/>
-    <id>https://lydiazly.github.io/main</id>
+    <link href="https://lydiazly.github.io/blog/main"/>
+    <id>https://lydiazly.github.io/blog/main</id>
     <published>2018-07-03T03:56:13.000Z</published>
     <updated>2018-07-03T03:56:13.000Z</updated>
     
@@ -488,19 +488,19 @@ class=&quot;uri&quot;&gt;https://python4astronomers.github.io&lt;/a&gt;&lt;/li&g
     
     
     
-    <category term="Lecture Topics" scheme="https://lydiazly.github.io/categories/Lecture-Topics/"/>
+    <category term="Lecture Topics" scheme="https://lydiazly.github.io/blog/categories/Lecture-Topics/"/>
     
     
-    <category term="python" scheme="https://lydiazly.github.io/tags/python/"/>
+    <category term="python" scheme="https://lydiazly.github.io/blog/tags/python/"/>
     
-    <category term="jupyter" scheme="https://lydiazly.github.io/tags/jupyter/"/>
+    <category term="jupyter" scheme="https://lydiazly.github.io/blog/tags/jupyter/"/>
     
   </entry>
   
   <entry>
     <title>Python 安装和配置</title>
-    <link href="https://lydiazly.github.io/installpy"/>
-    <id>https://lydiazly.github.io/installpy</id>
+    <link href="https://lydiazly.github.io/blog/installpy"/>
+    <id>https://lydiazly.github.io/blog/installpy</id>
     <published>2018-07-03T03:45:13.000Z</published>
     <updated>2018-07-03T03:45:13.000Z</updated>
     
@@ -513,22 +513,22 @@ with python 3.10.&lt;/font&gt;&lt;/small&gt;&lt;/p&gt;</summary>
     
     
     
-    <category term="Lecture Topics" scheme="https://lydiazly.github.io/categories/Lecture-Topics/"/>
+    <category term="Lecture Topics" scheme="https://lydiazly.github.io/blog/categories/Lecture-Topics/"/>
     
     
-    <category term="python" scheme="https://lydiazly.github.io/tags/python/"/>
+    <category term="python" scheme="https://lydiazly.github.io/blog/tags/python/"/>
     
-    <category term="conda" scheme="https://lydiazly.github.io/tags/conda/"/>
+    <category term="conda" scheme="https://lydiazly.github.io/blog/tags/conda/"/>
     
-    <category term="jupyter" scheme="https://lydiazly.github.io/tags/jupyter/"/>
+    <category term="jupyter" scheme="https://lydiazly.github.io/blog/tags/jupyter/"/>
     
-    <category term="astropy" scheme="https://lydiazly.github.io/tags/astropy/"/>
+    <category term="astropy" scheme="https://lydiazly.github.io/blog/tags/astropy/"/>
     
-    <category term="sunpy" scheme="https://lydiazly.github.io/tags/sunpy/"/>
+    <category term="sunpy" scheme="https://lydiazly.github.io/blog/tags/sunpy/"/>
     
-    <category term="install" scheme="https://lydiazly.github.io/tags/install/"/>
+    <category term="install" scheme="https://lydiazly.github.io/blog/tags/install/"/>
     
-    <category term="astronomy" scheme="https://lydiazly.github.io/tags/astronomy/"/>
+    <category term="astronomy" scheme="https://lydiazly.github.io/blog/tags/astronomy/"/>
     
   </entry>
   
