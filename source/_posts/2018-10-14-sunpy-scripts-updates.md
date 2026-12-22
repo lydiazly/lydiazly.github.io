@@ -9,7 +9,7 @@ Update:
 <p>
 {% btn https://github.com/lydiazly/python-intro/raw/master/notebooks/example_hmi.zip, Jupyter Notebook, download fa-fw %} <wbr>
 {% btn https://pan.baidu.com/s/1nwsIcDr?pwd=s5re, Example Data, download fa-fw %} <wbr>
-{% btn https://github.com/lydiazly/python-intro/raw/master/sunpy-modules.zip, User Module, download fa-fw %}<nobr> (<a href="https://github.com/lydiazly/scripts-sunpy/tree/master/modules">source</a> / <a href="/usr_sunpy.html">doc</a>)
+{% btn https://github.com/lydiazly/python-intro/raw/master/sunpy-modules.zip, User Module, download fa-fw %}<nobr> (<a href="https://github.com/lydiazly/scripts-sunpy/tree/master/modules">source</a> / <a href="/blog/usr_sunpy.html">doc</a>)
 </p>
 
 [ Tested ]

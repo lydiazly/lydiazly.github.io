@@ -13,7 +13,8 @@ timezone: 'America/Vancouver'
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: https://lydiazly.github.io
+url: https://lydiazly.github.io/blog
+root: /blog/
 permalink: :year-:month-:day-:title.html
 permalink_defaults:
   lang: en
@@ -116,7 +117,8 @@ theme: next
 ## Docs: https://hexo.io/docs/one-command-deployment
 deploy:
   type: git
-  repo: git@github.com:lydiazly/lydiazly.github.io.git
+  repo: git@github.com:lydiazly/blog.git
+  branch: master
 
 # hexo-generator-tag
 tag_generator:

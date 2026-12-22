@@ -8,7 +8,7 @@ date: 2018-10-14 16:06:23
 <p>
 {% btn https://github.com/lydiazly/python-intro/raw/master/notebooks/example_hmi.zip, Jupyter Notebook, download fa-fw %} <wbr>
 {% btn https://pan.baidu.com/s/1nwsIcDr?pwd=s5re, Example Data, download fa-fw %} <wbr>
-{% btn https://github.com/lydiazly/python-intro/raw/master/sunpy-modules.zip, User Module, download fa-fw %}<nobr> (<a href="https://github.com/lydiazly/scripts-sunpy/tree/master/modules">source</a> / <a href="/usr_sunpy.html">doc</a>)
+{% btn https://github.com/lydiazly/python-intro/raw/master/sunpy-modules.zip, User Module, download fa-fw %}<nobr> (<a href="https://github.com/lydiazly/scripts-sunpy/tree/master/modules">source</a> / <a href="/blog/usr_sunpy.html">doc</a>)
 </p>
 
 ```python
@@ -232,7 +232,7 @@ mapbz.peek()
 
 
 
-<img src="/example_plothmi/plothmi1.png" width="640">
+<img src="/blog/example_plothmi/plothmi1.png" width="640">
 
 
 ## Plot
@@ -264,7 +264,7 @@ ax1.legend(loc='upper right', fontsize=8, markerscale=0.6);
 
 
 
-<img src="/example_plothmi/plothmi2.png" width="800">
+<img src="/blog/example_plothmi/plothmi2.png" width="800">
 
 
 ## Submap
@@ -322,7 +322,7 @@ ax1.set_ylim((valid_index[1].min()-100, valid_index[1].max()+100));  # pix
 
 
 
-<img src="/example_plothmi/plothmi3.png" width="800">
+<img src="/blog/example_plothmi/plothmi3.png" width="800">
 
 
 ```python
@@ -339,7 +339,7 @@ plot_vmap(smapbx, smapby, smapbz, ax2, cmin=20., vmax=500., cmap='binary',
 
 
 
-<img src="/example_plothmi/plothmi4.png" width="900">
+<img src="/blog/example_plothmi/plothmi4.png" width="900">
 
 
 ### Without disambiguation:
@@ -358,5 +358,5 @@ plot_vmap(smapbx, smapby, smapbz, ax2, cmin=20., vmax=500., cmap='binary',
 
 
 
-<img src="/example_plothmi/plothmi5.png" width="900">
+<img src="/blog/example_plothmi/plothmi5.png" width="900">
 

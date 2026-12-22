@@ -8,7 +8,7 @@ date: 2018-10-14 16:06:31
 <p>
 {% btn https://github.com/lydiazly/python-intro/raw/master/notebooks/example_hmi.zip, Jupyter Notebook, download fa-fw %} <wbr>
 {% btn https://pan.baidu.com/s/1nwsIcDr?pwd=s5re, Example Data, download fa-fw %} <wbr>
-{% btn https://github.com/lydiazly/python-intro/raw/master/sunpy-modules.zip, User Module, download fa-fw %}<nobr> (<a href="https://github.com/lydiazly/scripts-sunpy/tree/master/modules">source</a> / <a href="/usr_sunpy.html">doc</a>)
+{% btn https://github.com/lydiazly/python-intro/raw/master/sunpy-modules.zip, User Module, download fa-fw %}<nobr> (<a href="https://github.com/lydiazly/scripts-sunpy/tree/master/modules">source</a> / <a href="/blog/usr_sunpy.html">doc</a>)
 </p>
 
 ```python
@@ -129,7 +129,7 @@ ax1.set_ylim((valid_index[1].min()-100, valid_index[1].max()+100));  # pix
 
 
 
-<img src="/example_projection/projection1.png" width="800">
+<img src="/blog/example_projection/projection1.png" width="800">
 
 
 ```python
@@ -148,7 +148,7 @@ plot_vmap(smapbx, smapby, smapbz, ax2, iskip=iskip, jskip=jskip, cmin=50., vmax=
 
 
 
-<img src="/example_projection/projection2.png" width="900">
+<img src="/blog/example_projection/projection2.png" width="900">
 
 
 ## Projection
@@ -188,5 +188,5 @@ ax3.set_ylim((-110,100));  # arcsec
 
 
 
-<img src="/example_projection/projection3.png" width="900">
+<img src="/blog/example_projection/projection3.png" width="900">
 
